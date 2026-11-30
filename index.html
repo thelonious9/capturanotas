@@ -1218,7 +1218,7 @@
 
         <label for="firma">Firma</label>
         <div class="campo">
-          <input type="text" id="firma" name="firma" autocomplete="off">
+          <input type="text" id="firma" name="firma" autocomplete="off" required>
           <button type="button" class="btn-campo" onclick="mostrarSugerencias('firma','sugFirma')" tabindex="-1" title="Ver sugerencias"><i class="fa-solid fa-chevron-down"></i></button>
           <input type="checkbox" id="checkFirma" onchange="alternarBloqueo('firma')" tabindex="-1">
           <label for="checkFirma" class="lock-label" title="Bloquear/Desbloquear"><i class="fa-solid fa-lock"></i></label>
@@ -1799,6 +1799,7 @@
           alternarBloqueo('canal');
         }
         canalInput.value = suggestedCanal;
+        marcarSeleccionValida('canal');
         localStorage.setItem('canal', suggestedCanal);
         checkCanal.checked = true;
         alternarBloqueo('canal');
@@ -3286,20 +3287,28 @@
     // ===== SUBMIT DEL FORMULARIO =====
     document.querySelector("form").addEventListener("submit", e => {
       e.preventDefault();
+      const camposVacios = camposDeDatos
+        .filter(id => id !== 'ordenCaptura' && id !== 'tema')
+        .filter(id => !document.getElementById(id).value.trim());
+      if (camposVacios.length > 0) {
+        alert(`🚨 Campos obligatorios faltantes:\n\n${camposVacios.map(id => encabezadosTabla[id]).join(', ')}`);
+        document.getElementById(camposVacios[0]).focus();
+        return;
+      }
       const camposAValidar = [
         { id: 'usuario', nombre: 'Usuario' },
         { id: 'genero', nombre: 'Género' },
         { id: 'medio', nombre: 'Medio' },
-        { id: 'firma', nombre: 'Firma', opcional: true },
+        { id: 'firma', nombre: 'Firma' },
         { id: 'dependencia', nombre: 'Dependencia' },
         { id: 'organismo', nombre: 'Organismo' },
+        { id: 'canal', nombre: 'Canal' },
         { id: 'estatus', nombre: 'Estatus' },
         { id: 'municipio', nombre: 'Municipio' }
       ];
       for (const campo of camposAValidar) {
         const input = document.getElementById(campo.id);
         const valorInput = input.value.trim();
-        if (!valorInput && campo.opcional) continue;
         const valorSeleccionado = input.dataset.valorSeleccionado || '';
         const seleccionValida = valorSeleccionado && normalizarClave(valorSeleccionado) === normalizarClave(valorInput);
         if (!seleccionValida) {
