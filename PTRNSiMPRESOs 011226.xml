@@ -1,0 +1,1749 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<NotasRadio xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Roban más autos por la noche</Titular>
+		<Contenido>Más de la mitad de los robos de vehículos en Hidalgo se concentran entre las 19:00 y las 7:00 horas, de acuerdo con datos de la Asociación Nacional de Empresas de Rastreo y Protección Vehicular (ANERPV). El 26% ocurre de 19:00 a 24:00 hrs y otro 26% de 0:00 a 7:00 hrs.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Incidencia Delictiva</Tema_segun_la_fuente>
+		<Sintesis>La ANERPV reportó que más del 50% del robo de vehículos en la entidad se comete durante el horario nocturno y de madrugada.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>ANERPV</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Jitomate se vende hasta en $50</Titular>
+		<Contenido>El precio del jitomate volvió a incrementarse en Pachuca hasta alcanzar los 50 pesos por kilogramo en el mercado Primero de Mayo a consecuencia de las bajas temperaturas registradas el fin de semana, aunque existen ofertas de menor calidad desde 18 pesos el medio kilo.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Canasta básica</Tema_segun_la_fuente>
+		<Sintesis>Comerciantes del mercado Primero de Mayo reportan que el precio del jitomate de calidad ascendió a 50 pesos por kilo en Pachuca debido a las heladas invernales.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Alma Leticia Sánchez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Operan cuatro aplicaciones de transporte</Titular>
+		<Contenido>El director del STCH, José Antonio Pérez Sánchez, informó que en Hidalgo operan de forma irregular las aplicaciones Pronto, Cabify, InDrive y BlaBlaCar, acumulando 109 vehículos sancionados y multas de hasta 87 mil pesos. La titular de Semot, Lizbeth Robles, hizo un llamado a la población a no contratar servicios no autorizados.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apps de transporte</Tema_segun_la_fuente>
+		<Sintesis>El STCH y Semot detectaron 4 aplicaciones y 20 particulares operando transporte de pasajeros no autorizado en Hidalgo, sancionando a 129 unidades en total.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Blanca Soriano</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>STCH, Semot, PGJEH, Sitmah</Dependencias_mencionadas>
+		<Actores_mencionados>José Antonio Pérez Sánchez, Lizbeth Robles Gutiérrez, Humberto Cabrera Román</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Despliegue de seguridad por fiestas</Titular>
+		<Contenido>La Secretaría de Seguridad Pública de Hidalgo (SSPH) desplegará 5 mil 580 elementos policiacos estatales y municipales, 1,395 patrullas y 21 motocicletas como parte del Operativo Fiestas Decembrinas 2026 del 1 de diciembre al 6 de enero de 2027 en los 84 municipios de la entidad.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Operativo de Seguridad</Tema_segun_la_fuente>
+		<Sintesis>La SSPH puso en marcha el Operativo Fiestas Decembrinas 2026 con más de 5 mil 500 policías desplegados en carreteras y zonas turísticas de Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Blanca Soriano</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, Guardia Nacional, C5i</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Aumentan los casos de VIH en la entidad</Titular>
+		<Contenido>Los casos confirmados de VIH en Hidalgo registraron un aumento del 12.5% hasta la semana epidemiológica 44 de 2026, acumulando 361 diagnósticos frente a 321 reportados en el mismo periodo de 2025. Se trata de la cifra federal más alta para la entidad en el mismo corte en los últimos cinco años.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Vigilancia Epidemiológica</Tema_segun_la_fuente>
+		<Sintesis>El Boletín Epidemiológico de la Secretaría de Salud federal registró 361 casos confirmados de VIH en Hidalgo durante 2026, representando un incremento de 12.5% respecto a 2025.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Maximiliano Pérez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Inegi</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>La Navidad ya está en Pachuca</Titular>
+		<Contenido>Desde hace 30 años el establecimiento Pinos Navideños Pachuca ofrece sobre el bulevar Colosio árboles de Navidad naturales de la variedad Douglas importados de Canadá y Estados Unidos, con costos que oscilan entre mil 400 y 2 mil 800 pesos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Fiestas decembrinas</Tema_segun_la_fuente>
+		<Sintesis>Comerciantes en Pachuca iniciaron la venta de árboles navideños naturales importados con opciones de acabado verde o nevado para las fiestas de fin de año.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Gustavo Vargas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Actores_mencionados>Guadalupe Félix Esteban</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Cierran carretera por falta de luz</Titular>
+		<Contenido>Habitantes de la localidad El Barrio de El Carmen en Chapulhuacán bloquearon por segunda ocasión la carretera federal México-Laredo para exigir la reconstrucción de la vía Panamericana y la ampliación del suministro eléctrico de la CFE.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>9</Liga>
+		<Municipio>Chapulhuacán</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Bloqueo Carretero</Tema_segun_la_fuente>
+		<Sintesis>Vecinos de Chapulhuacán cerraron la vía federal México-Laredo demandando atención de la CFE por apagones y la rehabilitación de la carpeta asfáltica.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Omar Santiago</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>CFE, Guardia Nacional, Gobernación</Dependencias_mencionadas>
+		<Actores_mencionados>Raciel Lira Vizueth</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Acuerdan erradicar violencia</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar asistió a la 60 sesión del Sistema Nacional para Prevenir, Atender, Sancionar y Erradicar las Violencias contra las Mujeres encabezada por la presidenta Claudia Sheinbaum, respaldando las iniciativas federales contra el feminicidio y destacando más de 147 mil atenciones brindadas a mujeres hidalguenses.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>9</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Erradicación Violencia De Género</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca refrendó su apoyo a la propuesta federal de Ley General contra el Feminicidio y acciones integrales para la protección de las mujeres.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Blanca Soriano</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Presidencia, Inegi</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Claudia Sheinbaum Pardo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Proyectan alumnos de UPH una central de autobuses en Huejutla</Titular>
+		<Contenido>Estudiantes de Ingeniería en Logística de la Universidad Politécnica de Huejutla (UPH) diseñaron un proyecto para reubicar la central de autobuses fuera del área urbana, concentrando 19 andenes para transporte foráneo y local para reducir el congestionamiento vial.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>13</Liga>
+		<Municipio>Huejutla</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Desarrollo Urbano</Tema_segun_la_fuente>
+		<Sintesis>Alumnos de la UPH presentaron una propuesta ejecutiva de central camionera para Huejutla encaminada a ordenar el tráfico y el comercio ambulante.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Rubén Juárez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>UPH, SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>José Eugenio Segura Marroquín</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>César Flores logra cuatro medallas</Titular>
+		<Contenido>El deportista César Flores Montesinos obtuvo cuatro medallas en natación durante los 54 Juegos Nacionales Deportivos de los Trabajadores en Oaxtepec y logró su clasificación a los World Sport Games de junio de 2027 en Dinamarca.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>16</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Justa Deportiva</Tema_segun_la_fuente>
+		<Sintesis>El nadador hidalguense César Flores cosechó cuatro preseas en los Juegos de los Trabajadores y amarró su boleto para el Mundial de Dinamarca 2027.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Héctor Santoy</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>Inhide</Dependencias_mencionadas>
+		<Actores_mencionados>César Flores Montesinos</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Silvia Cruz conquista bronce en Panamericano</Titular>
+		<Contenido>La judoca hidalguense Silvia Margarita Cruz Cerecer obtuvo la medalla de bronce por equipos en los Campeonatos Panamericanos Juveniles Cancún 2026, siendo la única representante del estado en subir al podio internacional.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>16</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Deportes</Tema_segun_la_fuente>
+		<Sintesis>Silvia Cruz destacó al conseguir la presea de bronce en la modalidad por equipos durante el Panamericano Juvenil de Judo en Cancún.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Héctor Santoy</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>Asociación Hidalguense de Judo, Inhide</Dependencias_mencionadas>
+		<Actores_mencionados>Silvia Margarita Cruz Cerecer, Verónica González, Emilio Raid Ramírez Valle, Oscar Sosa López</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Selecciones de basquet, a nacionales</Titular>
+		<Contenido>Las selecciones estatales femeniles de baloncesto de Hidalgo se coronaron campeonas nacionales en Guanajuato en las categorías 2013-2014 y 2015-2016, destacando las jugadoras Alexa Barrera e Ivanna Rodríguez como MVP de sus torneos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>16</Liga>
+		<Municipio>Mixquiahuala</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Deportes</Tema_segun_la_fuente>
+		<Sintesis>Hidalgo logró doble campeonato nacional de básquetbol femenil en Guanajuato tras vencer a las escuadras locales y del Estado de México.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Luis Carlos León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>Inhide</Dependencias_mencionadas>
+		<Actores_mencionados>Alexa Barrera, Ivanna Rodríguez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Sin Hidalgo gana dos medallas</Titular>
+		<Contenido>Hidalgo concluyó su participación en el XXXIII Campeonato Nacional Charro Mayor en Tlaxcala adjudicándose un segundo lugar en jineteo de yegua por Edgar Salvador Morales Olvera y un tercer lugar en pial de ruedo por Marcelo Arrieta Samperio.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>16</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>MUNDO CHARRO</Tema_segun_la_fuente>
+		<Sintesis>Charros de Hidalgo lograron dos puestos de podio individual durante el Nacional Charro Mayor disputado en el lienzo Adolfo López Mateos de Tlaxcala.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Luis Carlos León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>Federación Mexicana de Charrería</Dependencias_mencionadas>
+		<Actores_mencionados>Edgar Salvador Morales Olvera, Marcelo Arrieta Samperio</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Hidalgo suma 115 empresas con el distintivo Hecho en México</Titular>
+		<Contenido>En Hidalgo, 115 empresas cuentan con el distintivo nacional Hecho en México para integrarse a cadenas de proveeduría y mercados internacionales, informó Carlos Henkel Escorza, titular de Sedeco. Destacó además el apoyo a 48 cooperativas por 8.9 millones de pesos y la inversión en programas de economía social como Transformando con la Juventud y Tu Experiencia Transforma.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Empresas beneficiadas</Tema_segun_la_fuente>
+		<Sintesis>La Sedeco reportó que 115 empresas hidalguenses han obtenido el sello Hecho en México, además de la entrega de apoyos a cooperativas y programas productivos.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Adela Garmez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Dependencias_mencionadas>Sedeco, UAEH, UPH</Dependencias_mencionadas>
+		<Actores_mencionados>Carlos Henkel Escorza</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Cruz Neri afirma que han atendido observaciones de la CNDH en Ceresos</Titular>
+		<Contenido>El titular de la Secretaría de Seguridad Pública de Hidalgo (SSPH), Salvador Cruz Neri, afirmó que han atendido las observaciones de la CNDH en los centros penitenciarios de la entidad mediante la construcción de nuevos módulos en los penales para reducir el hacinamiento y la sobrepoblación.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Inspección Ceresos</Tema_segun_la_fuente>
+		<Sintesis>El titular de la SSPH afirmó que las observaciones de la CNDH sobre hacinamiento carcelario se atienden mediante la construcción de nuevos módulos en los penales.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Dulce Castillo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>CNDH, SSPH</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Continua la búsqueda de terreno para nuevo penal</Titular>
+		<Contenido>El secretario de Seguridad Pública de Hidalgo, Salvador Cruz Neri, señaló que continúa el proceso de ubicación de un predio adecuado para la edificación de un nuevo centro de reinserción social que responda a las necesidades operativas de la entidad.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Deficiencias en penales</Tema_segun_la_fuente>
+		<Sintesis>La SSPH mantiene la búsqueda de un predio apto para la edificación de un nuevo centro de reinserción social en Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Dulce Castillo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Hidalgo desplegará 5 mil 580 policías por fiestas decembrinas</Titular>
+		<Contenido>La Secretaría de Seguridad Pública de Hidalgo desplegará un operativo con 5 mil 580 policías y 687 vehículos para la vigilancia de festividades decembrinas en los 84 municipios, concentrando esfuerzos en zonas de afluencia, carreteras y celebraciones religiosas, coordinados con el C5i y el 911.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Operativo de Seguridad</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Seguridad Pública alistó a 5 mil 580 agentes policiacos para salvaguardar las fiestas de fin de año en la entidad.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Dulce Castillo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, Guardia Nacional, C5i</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Preparan prueba piloto para regresar el Tuzobús nocturno</Titular>
+		<Contenido>La Secretaría de Movilidad y Transporte (Semoth), dirigida por Lizbeth Robles Gutiérrez, ejecutará durante diciembre una prueba piloto del Tuzobús nocturno para analizar el flujo de usuarios y la factibilidad operativa del horario extendido en la zona metropolitana.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>18</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Tuzobús nocturno</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Movilidad efectuará una prueba piloto del Tuzobús en horario nocturno para evaluar la demanda del transporte en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Adela Garmez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Sitmah</Dependencias_mencionadas>
+		<Actores_mencionados>Lizbeth Robles Gutiérrez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Hidalgo promueve la participación migrante en el desarrollo productivo</Titular>
+		<Contenido>La Sedeco, CITNOVA y la STPSH llevaron a cabo el seminario virtual 'El Desarrollo de Inversiones Inteligentes México-Estados Unidos' para impulsar proyectos científicos, becas de posgrado y vinculación laboral con la comunidad migrante hidalguense.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>18</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Migrantes</Tema_segun_la_fuente>
+		<Sintesis>El gobierno estatal impulsó un foro virtual con migrantes hidalguenses para canalizar inversiones hacia proyectos de desarrollo tecnológico y laboral.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Dependencias_mencionadas>Sedeco, CITNOVA, STPSH</Dependencias_mencionadas>
+		<Actores_mencionados>Óscar Javier González Hernández, Julio Menchaca</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Centro de las Artes de Hidalgo invita hoy a recibir la Navidad</Titular>
+		<Contenido>El Centro de las Artes de Hidalgo, promovido por la Secretaría de Cultura estatal, iniciará hoy sus actividades decembrinas con el Encendido de Luces a las 18:30 horas, integrando espectáculos de danza, coros infantiles y la tradicional pastorela en un ambiente familiar.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>19</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Evento Cultural</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Cultura dará inicio a las actividades navideñas en el Centro de las Artes con conciertos corales, muestras de danza y pastorela.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura</Dependencias_mencionadas>
+		<Actores_mencionados>Carolina Lara, Daniel Serrano, Gisela Machado, Enoch Romeo Muñoz Cancino, Nancy Doroteo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Hasta 5 mil 580 efectivos darán seguridad a fiestas</Titular>
+		<Contenido>Un total de 5 mil 580 elementos de la Policía Estatal y de las corporaciones municipales participarán en el operativo Fiestas Decembrinas 2026, que la Secretaría de Seguridad Pública de Hidalgo desplegará del 1 de diciembre al 6 de enero. El secretario Salvador Cruz Neri detalló que se contará con 1,395 patrullas, 21 motocicletas, 4 ambulancias y la vigilancia del C5i.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Operativo de Seguridad</Tema_segun_la_fuente>
+		<Sintesis>La SSPH desplegará 5,580 policías y 1,395 patrullas en los 84 municipios de Hidalgo para resguardar a las familias durante las festividades decembrinas y prevenir delitos.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, C5i, Guardia Nacional</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Bomberos actualizan respuesta a urgencias</Titular>
+		<Contenido>Elementos de Bomberos y Protección Civil de Tulancingo recibieron capacitación especializada en rescate vehicular, atención de traumatismos y rescate en estructuras colapsadas durante el mes de octubre. Jesús García Ávila, director del área, destacó que la formación permanente permite compartir conocimientos y formar primeros respondientes en otras dependencias.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Capacitación PC</Tema_segun_la_fuente>
+		<Sintesis>Bomberos y Protección Civil de Tulancingo capacitaron a su personal en rescate vehicular e inestabilidad de laderas, además de impartir talleres a otras áreas municipales.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Protección Civil, SRE, DIF</Dependencias_mencionadas>
+		<Actores_mencionados>Jesús García Ávila</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Destinan $90 millones a nuevo penal</Titular>
+		<Contenido>El secretario de Seguridad Pública estatal, Salvador Cruz Neri, informó que para el ejercicio fiscal 2027 la Secretaría de Hacienda destinó 90 millones de pesos para la edificación del nuevo Centro de Reinserción Social. Aún se evalúan terrenos en la región del Valle del Mezquital para garantizar que no tengan inconvenientes legales.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Ixmiquilpan</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Construcción de Cereso</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Seguridad Pública estatal cuenta con 90 millones de pesos presupuestados para construir un nuevo Cereso en la región del Valle del Mezquital, tras evaluar terrenos sin problemas jurídicos.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Alejandro Reyes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, Hacienda</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri, Julio Menchaca</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Semot impone 129 multas por transporte irregular</Titular>
+		<Contenido>La titular de la Secretaría de Movilidad y Transporte (Semot), Lyzbeth Robles Gutiérrez, informó que en dos meses las multas por transporte pirata e irregular aumentaron más de 100%, alcanzando 129 sanciones. De ellas, 109 corresponden a plataformas móviles como Uber, Didi, In-Drive y Cabify, aplicándose la sanción máxima de 87 mil 982 pesos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Multas transporte público</Tema_segun_la_fuente>
+		<Sintesis>La Semot sancionó a 129 conductores de transporte no autorizado mediante aplicaciones y redes sociales, aplicando multas máximas de hasta 87,982 pesos.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Teodoro Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, STCH</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles Gutiérrez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Atacan a personal de Movilidad en Pachuca</Titular>
+		<Contenido>Tres trabajadores de la Secretaría de Movilidad y Transporte (Semot) fueron agredidos físicamente e insultados en Plaza del Valle tras concluir su jornada laboral. La titular Lyzbeth Robles Gutiérrez confirmó que un agresor fue detenido y remitido ante el Ministerio Público de la PGJEH.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Agresión a servidor público</Tema_segun_la_fuente>
+		<Sintesis>Inspectores y un chofer de la Semot sufrieron una agresión en Plaza del Valle al concluir sus labores; el presunto responsable fue detenido por la policía municipal.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Miriam Avilés</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles Gutiérrez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Alistan rehabilitación del Tuzobús</Titular>
+		<Contenido>La Secretaría de Movilidad y Transporte destinará 98.5 millones de pesos para la rehabilitación integral de estaciones del Tuzobús, incluyendo elevadores, pintura, impermeabilización y fachadas. Asimismo, la titular informó sobre un incremento en los recorridos tras incorporar 140 unidades nuevas.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Rehabilitación estaciones Tuzobús</Tema_segun_la_fuente>
+		<Sintesis>Con una inversión de 98.5 millones de pesos, la Semot rehabilitará accesos, elevadores e infraestructura de las estaciones del sistema Tuzobús en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Teodoro Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Sitmah, Sipdus</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles Gutiérrez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Descartan daños en Hidalgo por sismo</Titular>
+		<Contenido>La Subsecretaría de Protección Civil y Gestión de Riesgos estatal confirmó que no se registraron daños ni afectaciones en Hidalgo tras el sismo de magnitud 6.8 con epicentro en Tonalá, Chiapas.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Sismo</Tema_segun_la_fuente>
+		<Sintesis>Protección Civil de Hidalgo descartó afectaciones en la entidad luego del movimiento telúrico de 6.8 grados registrado en Tonalá, Chiapas.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Protección Civil</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Reúne DIF a 32 emprendedoras</Titular>
+		<Contenido>El DIF municipal de Huejutla instaló un bazar con 32 emprendedoras locales en la Plaza Nicandro Castillo como parte de la jornada de 16 días de activismo contra la violencia de género.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Huejutla</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Impulso a mujeres emprendedoras</Tema_segun_la_fuente>
+		<Sintesis>El DIF de Huejutla abrió un espacio de venta e impulso comercial para 32 emprendedoras en el centro del municipio en el marco de la no violencia hacia las mujeres.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>DIFH</Dependencia>
+		<Dependencias_mencionadas>DIFH</Dependencias_mencionadas>
+		<Actores_mencionados>Kristel Rodríguez Flores</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Faltan custodios en los penales</Titular>
+		<Contenido>El secretario de Seguridad Pública estatal, Salvador Cruz Neri, reconoció la existencia de un déficit de personal penitenciario en los 12 Ceresos de Hidalgo.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Deficiencias en penales</Tema_segun_la_fuente>
+		<Sintesis>La SSPH admitió que falta cubrir plazas de policías de custodia en los doce centros de reinserción social de la entidad.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>Anuncian fin de USICAMM tras consulta nacional</Titular>
+		<Contenido>La Secretaría de Educación Pública anunció la desaparición de la USICAMM tras una consulta nacional en la que el 90.4% del magisterio votó por eliminar el organismo. Mario Delgado informó que se elaborará un nuevo marco de evaluación docente.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Mejora educativa</Tema_segun_la_fuente>
+		<Sintesis>La SEP eliminará la USICAMM tras una consulta nacional con más de 724 mil docentes y diseñará un nuevo sistema de evaluación respetuoso de los derechos laborales.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Miriam Avilés</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Mario Delgado</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Usuario>Magda Acuña</Usuario>
+		<Titular>El Centro de las Artes de Hidalgo recibirá la Navidad</Titular>
+		<Contenido>El Centro de las Artes de Hidalgo ofrecerá una jornada festiva de música, danza y teatro para dar inicio a las celebraciones decembrinas en Pachuca.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Evento Cultural</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Cultura invita al encendido de luces y programa artístico decembrino en el Centro de las Artes de Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Usuario>Sandra Sauza</Usuario>
+		<Titular>Tolcayuca dio la bienvenida a campeona centroamericana</Titular>
+		<Contenido>Habitantes de Tolcayuca recibieron a la deportista Dulce María García Juárez tras conquistar el primer lugar en el Campeonato Centroamericano y del Caribe de Boccia 2026 en Pachuca. La atleta fue recibida por familiares e integrantes del ayuntamiento en una caravana hasta la plaza principal, donde reconocieron su medalla de oro en la categoría BC3 individual y su contribución para obtener una plaza rumbo a los Juegos Parapanamericanos de Lima 2027.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Tolcayuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Deporte adaptado</Tema_segun_la_fuente>
+		<Sintesis>Tolcayuca dio una calurosa bienvenida a Dulce María García Juárez tras ganar medalla de oro en el Campeonato Centroamericano de Boccia y avanzar rumbo a Lima 2027.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Javier Quezada</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Inhide, Ayuntamiento de Tolcayuca</Dependencias_mencionadas>
+		<Actores_mencionados>Dulce María García Juárez, Martha Leticia Juárez García</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Usuario>Sandra Sauza</Usuario>
+		<Titular>Suman 109 sanciones contra conductores de apps de transporte</Titular>
+		<Contenido>Al corte del 27 de noviembre, la Secretaría de Movilidad y Transporte (Semot) aplicó 109 sanciones a choferes de aplicaciones como Pronto, inDrive, Cabify y BlaBlaCar por prestar servicio irregular en Hidalgo, además de 20 sanciones por ofertas en redes sociales. Las multas máximas alcanzan los 87 mil 982 pesos por carecer de autorización estatal.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Multas transporte público</Tema_segun_la_fuente>
+		<Sintesis>Semot sancionó a 109 conductores de plataformas digitales sin concesión en Hidalgo con multas de hasta 87 mil pesos por operar al margen de la ley estatal de transporte.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lorena Rosas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, STCH</Dependencias_mencionadas>
+		<Actores_mencionados>José Antonio Pérez Sánchez, Lyzbeth Robles</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Usuario>Sandra Sauza</Usuario>
+		<Titular>HIDALGO APOYA PLANES A FAVOR DE LAS MUJERES</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar participó en la sexagésima sesión ordinaria del Sistema Nacional para Prevenir, Atender, Sancionar y Erradicar las Violencias contra las Mujeres, encabezada por la presidenta Claudia Sheinbaum. El mandatario respaldó las cinco iniciativas acordadas para 2027 y destacó que su administración ha brindado atención a 147 mil 500 mujeres mediante 624 mil servicios integrales.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Erradicación Violencia De Género</Tema_segun_la_fuente>
+		<Sintesis>Julio Menchaca sumó a Hidalgo a los compromisos nacionales impulsados por Claudia Sheinbaum para erradicar la violencia contra las mujeres y fortalecer los espacios seguros.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Presidencia, Inegi</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Claudia Sheinbaum Pardo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Usuario>Sandra Sauza</Usuario>
+		<Titular>Desplegarán a más de 5 mil policías durante festividades navideñas</Titular>
+		<Contenido>Un total de 5 mil 580 elementos de la Policía Estatal y Mando Coordinado participarán en el operativo de seguridad por las fiestas navideñas del 1 de diciembre al 6 de enero en los 84 municipios de Hidalgo. La SSPH dispondrá de mil 395 patrullas, 21 motocicletas y ambulancias con presencia en carreteras, centros comerciales y eventos religiosos, implementando además los programas Tu Policía te Acompaña y Compra Segura.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Operativo de Seguridad</Tema_segun_la_fuente>
+		<Sintesis>La SSPH pondrá en marcha el operativo decembrino con 5 mil 580 policías y mil 395 patrullas para resguardar la seguridad de familias y visitantes en carreteras y comercios.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lorena Rosas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri, Dulce Alejandra Flores Márquez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Usuario>Sandra Sauza</Usuario>
+		<Titular>El DIF Huejutla pone en marcha su programa de vacunación</Titular>
+		<Contenido>El Sistema DIF Huejutla, en coordinación con IMSS-Bienestar, puso en marcha la Jornada de Vacunación Invernal en un módulo gratuito instalado frente a la presidencia municipal. La atención busca prevenir enfermedades respiratorias como Covid-19 e influenza priorizando a menores de cinco años, adultos mayores y embarazadas.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Huejutla</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Vacunación</Tema_segun_la_fuente>
+		<Sintesis>DIF Huejutla activó un módulo de vacunación gratuito en el centro del municipio para aplicar dosis contra la influenza y Covid-19 a grupos vulnerables.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>DIFH</Dependencia>
+		<Dependencias_mencionadas>DIFH, IMSS-Bienestar, Ayuntamiento de Huejutla</Dependencias_mencionadas>
+		<Actores_mencionados>Kristel Rodríguez Flores</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Usuario>Sandra Sauza</Usuario>
+		<Titular>Regresa la Navidad al corredor de museos en Tulancingo</Titular>
+		<Contenido>El Sistema DIF Tulancingo invitó al encendido de la Villa Navideña y actividades culturales este 3 de diciembre en la antigua estación del ferrocarril. Asimismo, municipios como Villa de Tezontepec, Tolcayuca y Tizayuca anunciaron desfiles, encendidos de árboles navideños y conciertos para iniciar los festejos decembrinos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>9</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Árbol de Navidad</Tema_segun_la_fuente>
+		<Sintesis>Tulancingo, Tolcayuca, Villa de Tezontepec y Tizayuca presentaron sus carteleras navideñas con desfiles, encendidos de árboles y eventos culturales comunitarios.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Mirely Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>DIFH</Dependencia>
+		<Dependencias_mencionadas>DIFH, Ayuntamiento de Tulancingo, Ayuntamiento de Tizayuca</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Transforman 12 mercados en espacios seguros</Titular>
+		<Contenido>El titular de la Secretaría de Desarrollo Económico de Gobierno del Estado (Sedeco), Carlos Henkel Escorza, aseguró que en dos años se impulsó la transformación de 12 mercados municipales en espacios seguros y dignos. En “La Mañanera del Pueblo”, destacó que lo anterior es el resultado del Programa Estatal para el Fortalecimiento de la Infraestructura de los Mercados Municipales, de tal manera que en el 2025 y 2026, se ha ejercido una inversión total de 18.6 millones de pesos. Respecto al año anterior, detalló que se beneficiaron los mercados municipales de Almoloya, Emiliano Zapata, Molango, Ixmiquilpan, Pachuca y Zimapán, con un recurso de 8.8 millones de pesos, beneficiando a 918 comerciantes. Mientras que en el 2026, seis municipios fueron favorecidos por el programa, entre ellos: Actopan, Agua Blanca, Huichapan, Mixquiahuala, San Bartolo Tutotepec y Singuilucan, con una inversión de 9.8 millones de pesos para beneficiar a 391 comerciantes.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Rehabilitación De Mercados</Tema_segun_la_fuente>
+		<Sintesis>La Sedeco ha invertido 18.6 millones de pesos en dos años para la transformación y fortalecimiento de la infraestructura de 12 mercados municipales en Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Ana Luisa Vega</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Dependencias_mencionadas>Sedeco</Dependencias_mencionadas>
+		<Actores_mencionados>Carlos Henkel</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Transporte metropolitano moviliza a 92 mil usuarios al día</Titular>
+		<Contenido>La incorporación de 140 nuevas unidades al transporte metropolitano de Hidalgo permitió incrementar 26 por ciento el número de personas usuarias, al pasar de aproximadamente 73 mil a más de 92 mil pasajeros diarios, informó Lyzbeth Robles Gutiérrez, titular de la Secretaría de Movilidad y Transporte de Hidalgo (Semoth). Durante una conferencia de prensa, la funcionaria señaló que la renovación de autobuses y vagonetas también redujo los tiempos de espera y permitió ampliar la cobertura de los recorridos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Modernización transporte público</Tema_segun_la_fuente>
+		<Sintesis>La Semoth informó que la incorporación de 140 nuevas unidades incrementó en 26% los usuarios diarios del transporte metropolitano, alcanzando a 92 mil pasajeros.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Oscar Raúl Pérez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Hidalgo, sede del Campeonato de Pesca de trucha y lobina</Titular>
+		<Contenido>La Federación Nacional de Pesca Deportiva convocó a clubes y asociaciones afiliadas a participar en el V Campeonato Nacional Abierto de Pesca de Trucha y Lobina desde Orilla 2026, que se realizará el próximo 5 de diciembre en el Lago de la Cruz, ubicado en el Bosque de las Truchas, en Huasca de Ocampo.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Municipio>Huasca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Justa Deportiva</Tema_segun_la_fuente>
+		<Sintesis>Huasca de Ocampo albergará el V Campeonato Nacional Abierto de Pesca de Trucha y Lobina el próximo 5 de diciembre en el Bosque de las Truchas.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Oscar Raúl Pérez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Cinco mil quinientos policías estatales y municipales en operativo decembrino 2026</Titular>
+		<Contenido>Con un despliegue de 5 mil 580 elementos de las policías estatal y municipales, el Gobierno del Estado de Hidalgo implementará el Operativo Fiestas Decembrinas 2026, del 1 de diciembre al 6 de enero de 2027, para brindar seguridad a las familias hidalguenses y visitantes durante las celebraciones de fin de año. Durante la conferencia de prensa semanal, el secretario de Seguridad Pública estatal, Salvador Cruz Neri, informó que la estrategia contará con mil 395 patrullas, 21 motocicletas, cuatro ambulancias y la cobertura de las 27 delegaciones regionales para atender los 84 municipios, mediante la coordinación de autoridades de los tres órdenes de gobierno.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Operativo de Seguridad</Tema_segun_la_fuente>
+		<Sintesis>La SSPH desplegará a más de 5 mil 500 policías estatales y municipales del 1 de diciembre al 6 de enero dentro del Operativo Fiestas Decembrinas 2026.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, C5i, Guardia Nacional</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Llama la Semot a no utilizar Uber, pues es irregular</Titular>
+		<Contenido>Debido a que la plataforma Uber ya permite viajes en Pachuca, la secretaria de Movilidad y Transporte (Semot), Lyzbeth Robles Gutiérrez, llamó a la ciudadanía a no utilizar este tipo de servicios, pues operan en la irregularidad. Además, dijo que se han aplicado 109 sanciones contra este tipo de plataformas. Por otra parte, José Antonio Pérez Sánchez, director del Sistema de Transporte Convencional de Hidalgo (STCH), señaló que se han aplicado 129 sanciones contra conductores que ofrecen su servicio en plataformas irregulares.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Apps de transporte</Tema_segun_la_fuente>
+		<Sintesis>La Semot advirtió que la plataforma Uber opera de manera irregular en Pachuca y exhortó a la población a no utilizarla; además, informó que se han aplicado 109 sanciones contra conductores de aplicaciones de transporte.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, STCH, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles Gutiérrez, José Antonio Pérez Sánchez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Habrá 5 mil elementos en el operativo decembrino</Titular>
+		<Contenido>Un total de 5 mil 580 elementos de la Policía estatal de los 84 municipios se desplegarán, como parte del operativo de fechas decembrinas, a partir del 1 de diciembre al 6 de enero, aseguró el secretario de Seguridad Pública de Hidalgo (SSPH), Salvador Cruz Neri. El funcionario aseguró que se contará con mil 395 patrullas, 21 motocicletas, cuatro ambulancias, 335 elementos del C5i y 19 mil 137 cámaras de vigilancia.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Operativo de Seguridad</Tema_segun_la_fuente>
+		<Sintesis>La SSPH desplegará 5 mil 580 policías estatales y municipales, patrullas y videovigilancia C5i en los 84 municipios del 1 de diciembre al 6 de enero como parte del Operativo Fiestas Decembrinas 2026.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, C5i, GN</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Narcomenudeo está presente en 75 de 84 demarcaciones</Titular>
+		<Contenido>El narcomenudeo registra incidencia en casi nueve de cada diez municipios de Hidalgo, pues entre enero y octubre de 2026 se iniciaron mil 147 carpetas de investigación por este delito, distribuidas en 75 de las 84 demarcaciones del estado, según cifras del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública (SESNSP). Pachuca encabeza la lista con 178 carpetas.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Combate Al Narcomenudeo</Tema_segun_la_fuente>
+		<Sintesis>Cifras del SESNSP revelan que el delito de narcomenudeo se detectó en 75 de los 84 municipios de Hidalgo de enero a octubre de 2026, acumulando 1,147 carpetas de investigación lideradas por Pachuca, Tulancingo y Tizayuca.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Luis Godínez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, Presidencia</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Entrega SSPH evidencias del caso Dania a la PGJEH</Titular>
+		<Contenido>A tres días del hallazgo sin vida de Dania Nayeli en la colonia Santa Julia, la Secretaría de Seguridad Pública de Hidalgo (SSPH) entregó toda la evidencia a la Procuraduría General de Justicia del Estado de Hidalgo (PGJEH) para que integre la carpeta de investigación bajo el protocolo de feminicidio.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Feminicidio</Tema_segun_la_fuente>
+		<Sintesis>La SSPH remitió a la PGJEH las grabaciones del C5i y evidencias sobre la muerte de Dania Nayeli para que la investigación sea conducida bajo el protocolo de feminicidio.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, PGJEH, C5i</Dependencias_mencionadas>
+		<Actores_mencionados>Salvador Cruz Neri</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Emmanuel Ortega vive con VIH y busca crear consciencia</Titular>
+		<Contenido>Desde hace más de cinco años, Emmanuel Ortega vive con diagnóstico positivo a VIH. Ahora difunde información para hacer consciencia sobre la importancia de los diagnósticos tempranos y los tratamientos disponibles, promoviendo el autocuidado y las redes de apoyo.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Promoción De La Salud</Tema_segun_la_fuente>
+		<Sintesis>Emmanuel Ortega comparte su testimonio como persona que vive con VIH para concientizar a la población sobre la importancia de realizarse pruebas oportunas y romper estigmas sociales.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Carmen Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH</Dependencias_mencionadas>
+		<Actores_mencionados>Emmanuel Ortega</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Detienen al exdirector de PC por incidente vial</Titular>
+		<Contenido>La Semot y el Ayuntamiento de Pachuca informaron que Alfonso R. M., exdirector de Protección Civil municipal, fue detenido tras cometer maniobras imprudentes e insultar a inspectores de transporte. Al ser revisado, se le encontró un radio policial reportado como robado en 2020 y una credencial vencida, por lo que fue denunciado por usurpación de funciones.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Usurpación de funciones</Tema_segun_la_fuente>
+		<Sintesis>Alfonso R. M., exdirector de Protección Civil de Pachuca, fue detenido tras un percance vial con inspectores de la Semot y denunciado por el ayuntamiento tras hallarle un radio policial robado y credencial vencida.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Ayuntamiento, SSPH</Dependencias_mencionadas>
+		<Actores_mencionados>Alfonso R. M., Lyzbeth Robles Gutiérrez, Eduardo Trejo Lino, Sergio Baños Rubio</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Llama Vanesa Escalante Arroyo a ampliar el periodo de gobierno</Titular>
+		<Contenido>Vanesa Escalante Arroyo, titular de la Secretaría de Salud de Hidalgo (SSH), sugirió a título personal que el Congreso local considere ampliar el periodo de la próxima gubernatura de dos a cinco años si se aprueba la exclusividad de candidaturas para mujeres, para otorgar las mismas condiciones que a los gobiernos masculinos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Reforma Electoral</Tema_segun_la_fuente>
+		<Sintesis>La secretaria de Salud, Vanesa Escalante, propuso revisar la duración del próximo periodo gubernamental de Hidalgo para ampliarlo a cinco años en caso de establecerse una candidatura exclusiva para mujeres.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Carmen Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Congreso, Morena</Dependencias_mencionadas>
+		<Actores_mencionados>Vanesa Escalante Arroyo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>San Andrés, la última ofrenda del Xantolo en la Huasteca</Titular>
+		<Contenido>Este 30 de noviembre culminaron formalmente las festividades del Xantolo en la Huasteca con la última ofrenda a San Andrés y el tradicional ritual del destape de los rostros de las cuadrillas de danzantes en municipios como Jaltocán y Huejutla.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Jaltocán</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Xantolo</Tema_segun_la_fuente>
+		<Sintesis>Con la ofrenda a San Andrés y el destape de caretas de los danzantes concluyeron oficialmente las celebraciones del Xantolo en diversas comunidades de la Huasteca hidalguense.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Salomón Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Sergio Felipe Amador</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Arranca la venta de los artículos de temporada en el Centro de Huejutla</Titular>
+		<Contenido>Comerciantes del Centro Histórico y del mercado de Huejutla iniciaron la venta formal de adornos, luces y artículos navideños ofertando variedad de productos con precios que van desde los 10 hasta más de 3 mil pesos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Huejutla</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Comercio Informal</Tema_segun_la_fuente>
+		<Sintesis>Comerciantes de Huejutla reportaron el inicio de la temporada de ventas decembrinas con ofertas en adornos e iluminación navideña en las principales calles comerciales.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Salomón Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Dependencias_mencionadas>Sedeco, Ayuntamiento</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Piden frenar poda drástica de árboles en la colonia 18 de Marzo</Titular>
+		<Contenido>Vecinos de la colonia 18 de Marzo en Atitalaquia detuvieron la poda drástica de pinos en su andador comunitario realizada por personal municipal, exigiendo la intervención de Ecología y un dictamen técnico que justifique los trabajos sin dañar los ejemplares.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Atitalaquia</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Protección ambiental</Tema_segun_la_fuente>
+		<Sintesis>Habitantes de Atitalaquia impidieron que cuadrillas municipales recortaran pinos a la mitad en la colonia 18 de Marzo y solicitaron evaluaciones ambientales antes de intervenir el arbolado.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Magda Olguín</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath, Ayuntamiento</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Incrementa turismo nacional en la Zona Arqueológica de Tula</Titular>
+		<Contenido>Estadísticas del INAH revelan que la Zona Arqueológica de Tula registró un aumento del 15.25% en la afluencia de visitantes nacionales entre enero y octubre de 2026, al recibir 124 mil 176 turistas mexicanos frente a 110 mil 341 del mismo periodo de 2025.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Tula</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo cultural</Tema_segun_la_fuente>
+		<Sintesis>La Zona Arqueológica de Tula acumuló 127 mil 173 visitantes en los primeros diez meses de 2026, impulsada por un repunte del 15.2% en el turismo nacional.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Magda Olguín</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo, Presidencia</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Ampliarán los servicios médicos en Tlaxocoyucan</Titular>
+		<Contenido>El gobierno municipal de Huasca de Ocampo inició la construcción de la primera etapa de una Casa de Salud en Tlaxocoyucan mediante faenas comunitarias y recursos del Faismun para brindar atención médica a familias rurales.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Huasca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Centro de salud</Tema_segun_la_fuente>
+		<Sintesis>Con trabajo comunitario y apoyo municipal, Huasca de Ocampo comenzó la edificación de una Casa de Salud en Tlaxocoyucan para ampliar la cobertura médica en la región.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Martha Sáenz</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Luis Felipe Lugo Salinas</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Educadoras de Inicial Primera infancia, prioridad educativa</Titular>
+		<Contenido>Agentes educativos del IHE participaron en el taller Ambientes de Aprendizaje en Educación Inicial para fortalecer la atención pedagógica y la crianza compartida para bebés y niños de 43 días a 3 años de edad en Hidalgo.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Educación inicial</Tema_segun_la_fuente>
+		<Sintesis>El IHE impartió capacitaciones a educadoras del nivel inicial para mejorar el diseño de espacios de juego y aprendizaje destinados a la primera infancia en el estado.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Tolcayuca, libre de humo de tabaco</Titular>
+		<Contenido>La Conasama y la SSH certificaron cinco inmuebles municipales de Tolcayuca como Espacios Libres de Humo de Tabaco y Emisiones para proteger la salud de trabajadores y usuarios frente al cigarro y vapeadores.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Tolcayuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Promoción De La Salud</Tema_segun_la_fuente>
+		<Sintesis>Edificios públicos del municipio de Tolcayuca recibieron la certificación de la SSH como espacios 100% libres de humo de tabaco y vapeadores.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Ayuntamiento, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Armando Zúñiga Gutiérrez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Aprenden Lengua de Señas en Huejutla</Titular>
+		<Contenido>El DIF Huejutla y el colectivo Mis Manos Hablan concluyeron un taller de Lengua de Señas Mexicana y la Segunda Carrera con Causa en el marco del Día Nacional de las Personas Sordas para fomentar la inclusión social.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Huejutla</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Apoyo a personas con discapacidad</Tema_segun_la_fuente>
+		<Sintesis>El Sistema DIF Huejutla realizó un taller de Lengua de Señas Mexicana y una carrera atlética inclusiva para conmemorar el Día Nacional de las Personas Sordas.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>DIFH</Dependencia>
+		<Dependencias_mencionadas>DIFH, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Kristel Rodríguez Flores</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Usuario>Francisco Villeda</Usuario>
+		<Titular>Exploran el rostro humano en Semblantes</Titular>
+		<Contenido>La Secretaría de Cultura de Tulancingo inauguró la exposición pictórica Semblantes en la galería Dolores Soto, reuniendo piezas del acervo de la Fundación Pascual para promover las artes plásticas entre la ciudadanía.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Exposición cultural</Tema_segun_la_fuente>
+		<Sintesis>En Tulancingo se presentó la muestra artística Semblantes con obras de la Fundación Pascual en la galería Dolores Soto.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura, Ayuntamiento</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Más de 100 conductores de apps recibieron multas</Titular>
+		<Contenido>La Secretaría de Movilidad y Transporte de Hidalgo (Semoth) ha impuesto 129 infracciones a conductores por prestar el servicio de transporte público sin concesión, de las cuales 109 corresponden a aplicaciones móviles como Pronto, BlaBlaCar, Cabify e inDrive, y 20 a traslados ofrecidos en redes sociales. Las multas ascienden a casi 86 mil pesos.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apps de transporte</Tema_segun_la_fuente>
+		<Sintesis>La Semoth ha sancionado a 129 conductores por ofrecer servicio de transporte irregular en Hidalgo, principalmente a través de plataformas digitales como Uber, inDrive y Cabify.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erick Perales</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, STCH</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles, José Antonio Pérez Sánchez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Invertirán casi 100 MDP para mejorar paraderos de Tuzobús</Titular>
+		<Contenido>Las estaciones del Tuzobús en Pachuca recibirán una rehabilitación integral con una inversión de 98 millones 579 mil 089 pesos, informaron autoridades de la Semoth. Los trabajos incluirán impermeabilización, pintura, renovación de pisos, fachadas, sanitarios y elevadores, mejorando el servicio que en agosto alcanzó 2.3 millones de usuarios.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Rehabilitación estaciones Tuzobús</Tema_segun_la_fuente>
+		<Sintesis>El Gobierno de Hidalgo invertirá casi 100 millones de pesos en la rehabilitación de estaciones, elevadores e infraestructura del Tuzobús en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erick Perales</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Sitmah, Sipdus</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Por amenazar a burócratas detienen a exfuncionario</Titular>
+		<Contenido>La Semoth confirmó la detención de un hombre en Plaza del Valle tras agredir verbalmente a tres inspectores de transporte. El detenido fue identificado como Alfonso Rico Morales, exdirector de Protección Civil de Pachuca, quien portaba un radio oficial reportado como robado en 2020, por lo que el ayuntamiento presentó una denuncia por usurpación de funciones.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Usurpación de funciones</Tema_segun_la_fuente>
+		<Sintesis>Alfonso Rico Morales, exdirector de Protección Civil de Pachuca, fue detenido tras amenazar a inspectores de movilidad y hallársele en posesión de un radio robado de la policía municipal.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erick Perales</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Ayuntamiento, SSPH, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Alfonso Rico, Lyzbeth Robles, Jorge Reyes, Eduardo Trejo Lino, Benjamín Rico</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Hidalgo en contra de la violencia a la mujer</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar participó en la 60 sesión ordinaria del Sistema Nacional para Prevenir, Atender, Sancionar y Erradicar las Violencias contra las Mujeres, encabezada por la presidenta Claudia Sheinbaum. Menchaca respaldó cinco iniciativas clave que se impulsarán en 2027, incluyendo la Ley General de Feminicidio y la creación de 500 Centros Libres.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Erradicación Violencia De Género</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca respaldó en Palacio Nacional las cinco iniciativas impulsadas por el Gobierno federal para combatir la violencia de género y proteger a las mujeres.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca, Claudia Sheinbaum, Laura Itzel Castillo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Van a demoler primaria en Tulancingo; edificarán otra</Titular>
+		<Contenido>La Secretaría de Educación Pública de Hidalgo (SEPH), encabezada por Natividad Castrejón, anunció que la escuela primaria Aquiles Serdán en Tulancingo será demolida y reconstruida en su totalidad por presentar severos daños estructurales. Durante el ciclo escolar 2026-2027 el alumnado será reubicado o tomará clases en modalidad virtual.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Reconstrucción de escuela</Tema_segun_la_fuente>
+		<Sintesis>La SEPH demolerá y reconstruirá la primaria Aquiles Serdán en Tulancingo tras detectar fallas estructurales; los estudiantes tomarán clases a distancia o en sedes alternas.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Usuario>Claudia Ávila</Usuario>
+		<Titular>Sismo de magnitud 6.8 sacude Chiapas</Titular>
+		<Contenido>Un sismo de magnitud 6.8 con epicentro en Arriaga, Chiapas, activó protocolos de emergencia, revisiones y desalojos preventivos en diversas entidades del país. En Hidalgo y Palacio Nacional en la Ciudad de México se activaron las alertas y evacuaciones sin que se registraran pérdidas humanas ni daños materiales graves.</Contenido>
+		<Fecha_de_publicacion>2026-12-01</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Sismo</Tema_segun_la_fuente>
+		<Sintesis>Un temblor de 6.8 grados con origen en Chiapas provocó la evacuación preventiva de inmuebles en Hidalgo y varios estados, reportándose saldo blanco.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>SSN, SASMEX, CNPC, Segobh</Dependencias_mencionadas>
+		<Actores_mencionados>Claudia Sheinbaum</Actores_mencionados>
+	</Nota>
+</NotasRadio>
