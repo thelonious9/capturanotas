@@ -1,0 +1,1096 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<NotasRadio xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Registra Hidalgo 25 muertes por Covid-19</Titular>
+		<Contenido>Hidalgo se mantiene como el estado con mayor número de defunciones por Covid-19 en el país y comparte con Chiapas el primer lugar nacional en fallecimientos por influenza estacional. Durante 2026 la entidad acumula 210 casos confirmados de Covid-19 y 25 defunciones, lo que representa el 17.7% de los fallecimientos a nivel nacional. Asimismo, la vacunación registra un avance de 34.6% en influenza y 27.7% en Covid-19.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Covid 19</Tema_segun_la_fuente>
+		<Sintesis>Hidalgo se ubica como el estado con mayor número de defunciones por Covid-19 en el país y comparte el primer lugar en mortalidad por influenza estacional.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Maximiliano Pérez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Secretaría de Salud de Hidalgo</Dependencias_mencionadas>
+		<Actores_mencionados>Vanesa Escalante Arroyo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Celebrarán con caravana guadalupana</Titular>
+		<Contenido>Con caravana y una celebración religiosa en honor a la Virgen de Guadalupe, integrantes de la Unión de Taxistas de Valle de San Javier en Pachuca conmemorarán su tradicional festejo previo al Día del Taxista. La peregrinación partirá desde Plaza Las Américas hacia la Basílica Menor de Santa María de Guadalupe (La Villita).</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Asuntos religiosos</Tema_segun_la_fuente>
+		<Sintesis>Taxistas de la Unión Valle de San Javier realizarán su habitual caravana y misa en La Villita como muestra de agradecimiento y encomienda previo al Día del Taxista.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Blanca Soriano</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot</Dependencias_mencionadas>
+		<Actores_mencionados>Oliver Gómez, Carlos Gutiérrez Ríos, Fabián Castro</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Conectan a Pachuca con el Metro Toreo</Titular>
+		<Contenido>La empresa AVM Ovnibus habilitó una nueva ruta de transporte directo que conecta a Pachuca con la estación del Metro Toreo de Cuatro Caminos en la Ciudad de México, con un costo de 120 pesos por persona y un tiempo estimado de recorrido de poco más de dos horas. La ruta ofrece diversas paradas intermedias sobre el trayecto.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Movilidad urbana</Tema_segun_la_fuente>
+		<Sintesis>Habilitan nueva ruta directa de autobuses entre la Central de Pachuca y el Metro Toreo en la CDMX, mejorando las alternativas de conectividad para los usuarios.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Blanca Soriano</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot</Dependencias_mencionadas>
+		<Actores_mencionados>Ernestina Velázquez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Consume+Hidalgo, apoyo al comercio</Titular>
+		<Contenido>En cinco años, la plataforma Consume+Hidalgo, operada por la Secretaría de Desarrollo Económico (Sedeco), incrementó un 110.9% el registro digital de comercios y emprendedores, pasando de mil 309 negocios en 2021 a dos mil 761 en la actualidad, abarcando una cobertura en el 83.33% de los municipios del estado.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apoyo a emprendedores</Tema_segun_la_fuente>
+		<Sintesis>La herramienta digital Consume+Hidalgo de la Sedeco supera los 2 mil 700 negocios registrados, conectando directamente a productores locales con consumidores.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Sonia Nochebuena</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Dependencias_mencionadas>Sedeco</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Cilantro sin alerta sanitaria por consumo</Titular>
+		<Contenido>La Secretaría de Salud de Hidalgo (SSH), a través de la Copriseh, descartó la existencia de alertas sanitarias que prohíban el consumo o venta de cilantro en establecimientos de comida. Precisó que las verificaciones son ordinarias y se enfocan en hacer cumplir la norma NOM-251 sobre lavado y desinfección de alimentos.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Alerta Sanitaria</Tema_segun_la_fuente>
+		<Sintesis>La SSH y la Copriseh informaron que no hay restricción sanitaria sobre el cilantro en Hidalgo y llamaron a desinfectar adecuadamente los hortalizas.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Maximiliano Pérez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Copriseh</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Julio Menchaca anuncia clínicas en el Cardonal</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar encabezó las Rutas de la Transformación en la comunidad de La Florida, municipio de Cardonal, donde anunció la edificación de cuatro clínicas del Sistema Universal de Salud, un centro gastronómico y entregó apoyos a empresas cooperativas, destacando el liderazgo económico de Hidalgo a nivel nacional.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>9</Liga>
+		<Municipio>Cardonal</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Ruta de la Transformación</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca presidió la jornada de trabajo en El Cardonal, anunciando infraestructura médica, centros artesanales y apoyos económicos para la región del Mezquital.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Omar Santiago</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Presidencia de la República</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Claudia Sheinbaum Pardo, Karla Hernández Cerroblanco, Cynthia Delgado Mendoza</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Cierran escuela en Tepehuacán</Titular>
+		<Contenido>Padres de familia de la escuela primaria Emiliano Zapata en la localidad de San Simón, Tepehuacán de Guerrero, cerraron las instalaciones del plantel para rechazar la incorporación de un estudiante expulsado de otra comunidad por presuntas agresiones, exigiendo la intervención directa de la SEPH.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>9</Liga>
+		<Municipio>Tepehuacán</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>cierre de escuela</Tema_segun_la_fuente>
+		<Sintesis>Comité de padres de familia en Tepehuacán se manifestó y cerró temporalmente la primaria Emiliano Zapata exigiendo condiciones de seguridad para la comunidad escolar.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Rubén Juárez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Cruz pierde por decisión dividida</Titular>
+		<Contenido>El boxeador hidalguense Javier Alejandro Cruz cayó por decisión dividida ante el uzbeco Shakhzod Polvonov en su primer combate disputado dentro de la President's Cup en Turquía, quedando cerca de avanzar a la ronda de medallas.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>16</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Deportes</Tema_segun_la_fuente>
+		<Sintesis>El pugilista hidalguense Javier Alejandro Cruz fue eliminado por decisión dividida en la President's Cup de boxeo celebrada en Turquía.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Luis Carlos León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>Inhide</Dependencias_mencionadas>
+		<Actores_mencionados>Javier Alejandro Cruz, Shakhzod Polvonov</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Realizarán campeonato de pesca en Huasca</Titular>
+		<Contenido>El municipio de Huasca de Ocampo será la sede del Quinto Campeonato Nacional Abierto de Pesca de Trucha y Lobina desde Orilla 2026 el próximo 5 de diciembre, reuniendo a competidores de ocho estados para fomentar el turismo deportivo.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>16</Liga>
+		<Municipio>Huasca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo deportivo</Tema_segun_la_fuente>
+		<Sintesis>Huasca de Ocampo albergará el Quinto Campeonato Nacional Abierto de Pesca de Trucha y Lobina con la participación de competidores de diversos estados.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Héctor Santoy</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Secretaría de Turismo</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Julio Menchaca Salazar se posicionó entre los cinco gobernadores mejor calificados</Titular>
+		<Contenido>Julio Menchaca Salazar se posicionó entre los cinco gobernadores mejor calificados, al obtener 67.2% de la aprobación ciudadana en el ranking nacional, de acuerdo con Demoscopia.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>1</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Aprobación Gobernador</Tema_segun_la_fuente>
+		<Sintesis>Julio Menchaca Salazar obtuvo 67.2% de aprobación ciudadana en el ranking nacional de Demoscopia, ubicándose entre los cinco gobernadores mejor calificados.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Más de 90% de personas localizadas en 11 meses</Titular>
+		<Contenido>De acuerdo con datos del Registro Nacional de Personas Desaparecidas y No Localizadas (RNPDNO), en lo que va del año, en Hidalgo 94.39% de las personas fueron localizadas con vida; no obstante, 154 aún continúan sin ser encontradas. El Registro Nacional contabilizó 713 casos en total, de los cuales 40 personas fueron halladas sin vida, lo que representó el 5.61%; mientras que 673 pudieron reencontrarse con sus familiares, representando el 94.39%. Los casos se centraron en los municipios de Pachuca, Tulancingo, Tizayuca, Mineral de la Reforma, Tula, Zempoala, Huejutla, Francisco I. Madero, Ixmiquilpan, Mixquiahuala, Actopan, San Agustín Tlaxiaca, Tepeji del Río, Atotonilco, Tepeapulco, Cuautepec, Zapotlán, entre otros. Del total de personas aún con reporte de no localizadas, 105 son hombres y 49 mujeres.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Búsqueda de personas</Tema_segun_la_fuente>
+		<Sintesis>En Hidalgo se ha localizado al 94.39% de las personas reportadas como desaparecidas en el año; sin embargo, 154 aún continúan sin ser encontradas.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Adela Garmez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh</Dependencias_mencionadas>
+		<Actores_mencionados>Adela Garmez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Detienen a autores de coche bomba</Titular>
+		<Contenido>La Fiscalía General de Justicia del Estado de Zacatecas (FGJEZ) detuvo a uno de los presuntos responsables de una explosión de coche bomba en el municipio de Villanueva. Se trata de Kevin Abel N, quien cuenta con registros previos de detención por el delito de narcomenudeo y que, en septiembre del presente año, obtuvo su libertad mediante una suspensión condicional del proceso, indicó la institución.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Zacatecas</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Detención</Tema_segun_la_fuente>
+		<Sintesis>La Fiscalía de Zacatecas capturó a Kevin Abel N, presunto involucrado en el estallido de un coche bomba en el municipio de Villanueva.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Kevin Abel N</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Inauguran Centro Gastronómico y Turístico de Santiago de Anaya</Titular>
+		<Contenido>La creación de una escuela de cocina tradicional y la apertura de espacios para la comercialización de productos locales forman parte de los proyectos que se desarrollarán en el Centro Gastronómico y Turístico de Santiago de Anaya, inmueble que ayer fue entregado por el gobierno federal y de Hidalgo a las autoridades municipales.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>19</Liga>
+		<Municipio>Santiago de Anaya</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo Gastronómico</Tema_segun_la_fuente>
+		<Sintesis>Se entregó el Centro Gastronómico y Turístico de Santiago de Anaya para albergar una escuela de cocina tradicional otomí y promover a artesanos e insumos locales.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Dulce Castillo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Danay Ángeles, Josefina Rodríguez Zamora</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Turismo. Inauguran centro gastronómico</Titular>
+		<Contenido>El gobernador Julio Menchaca entregó el Centro Gastronómico y Turístico de Santiago de Anaya, con inversión superior a 25.5 millones. La secretaria de Turismo, Josefina Rodríguez, destacó a Hidalgo como referente gastronómico y el espacio para preservar la cocina tradicional e impulsar la zona.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>1</Liga>
+		<Municipio>Santiago de Anaya</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo Gastronómico</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca inauguró el Centro Gastronómico y Turístico de Santiago de Anaya para preservar la cocina tradicional.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca, Josefina Rodríguez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Rebasa 100 mdp gasto trienal del Cereso capitalino</Titular>
+		<Contenido>La intervención en el Centro de Reinserción Social (Cereso) de Pachuca por parte de la administración estatal reflejó un gasto acumulado de 101 millones 203 mil 634.6 pesos de 2023 a 2026; es decir, gobierno destinó un monto superior al recurso necesario para edificar un nuevo penal, para lo cual etiquetaron 90 millones de pesos este año. De acuerdo con datos de transparencia del portal de la Secretaría de Infraestructura Pública y Desarrollo Urbano Sostenible, el penal de la capital hidalguense suma ocho intervenciones.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Ampliación Cereso</Tema_segun_la_fuente>
+		<Sintesis>La administración estatal destinó más de 101 millones de pesos en intervenciones de infraestructura en el Cereso de Pachuca entre 2023 y 2026.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Teodoro Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Reportan heladas y temperaturas bajo cero</Titular>
+		<Contenido>Este martes, las temperaturas descendieron hasta cinco grados bajo cero, con heladas, lluvias aisladas y rachas de viento de hasta 35 kilómetros por hora, de acuerdo con el Servicio Meteorológico Nacional. Protección Civil recomendó conducir con precaución.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Bajas temperaturas</Tema_segun_la_fuente>
+		<Sintesis>Protección Civil emitió recomendaciones a la población ante el descenso de temperaturas de hasta cinco grados bajo cero y heladas en la entidad.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>PC</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Reconocen a 98 establecimientos libres de humo de tabaco</Titular>
+		<Contenido>La Secretaría de Salud reconoció durante 2026 a 98 establecimientos como espacios 100 por ciento libres de humo de tabaco y emisiones. Suman ya 300 entornos certificados.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Promoción De La Salud</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Salud de Hidalgo otorgó reconocimientos a 98 establecimientos por acreditarse como libres de humo de tabaco y emisiones.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Tras 13 años, presa El Yathé prevé operar para abril</Titular>
+		<Contenido>A 13 años de su inauguración, la presa El Yathé, ubicada en Alfajayucan, podría entrar en operación en abril próximo, una vez concluida la construcción del canal de interconexión con la presa Vicente Aguirre. Esto permitirá conducir el agua hacia la zona de riego.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Alfajayucan</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Infraestructura Hidráulica</Tema_segun_la_fuente>
+		<Sintesis>La presa El Yathé iniciará operaciones en abril de 2027 tras concluir las obras del canal de interconexión para abastecer a la zona de riego en Alfajayucan.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Construirán en Matilde oficinas para Centros de Atención Infantil</Titular>
+		<Contenido>La Sipdus emitió una licitación pública para construir en la colonia Matilde de Pachuca las oficinas de la Coordinación de los Centros de Atención Infantil, con un plazo de ejecución de 91 días que abarcará de diciembre a marzo de 2027.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Obras De Infraestructura</Tema_segun_la_fuente>
+		<Sintesis>La Sipdus licitó la edificación de las nuevas instalaciones para los Centros de Atención Infantil en la colonia Matilde.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lorena Rosas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus, DIFH</Dependencias_mencionadas>
+		<Actores_mencionados>Edda Vite Ramos</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Declararon 98 nuevos lugares libres de humo de tabaco</Titular>
+		<Contenido>La Secretaría de Salud de Hidalgo y Copriseh otorgaron reconocimientos a 98 instituciones y establecimientos por cumplir los 20 criterios técnicos para acreditarse como Espacios 100% Libres de Humo de Tabaco y Emisiones.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Promoción De La Salud</Tema_segun_la_fuente>
+		<Sintesis>La SSH reconoció a cerca de cien centros laborales por garantizar instalaciones libres de emisiones y consumo de tabaco.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Copriseh</Dependencias_mencionadas>
+		<Actores_mencionados>Vanesa Escalante Arroyo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Menchaca inauguró Centro Gastronómico y Turístico en Santiago de Anaya</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar encabezó una gira de trabajo en Santiago de Anaya para inaugurar el Centro Gastronómico y Turístico junto a la secretaria de Turismo federal, Josefina Rodríguez Zamora, y supervisó en Cardonal las obras del nuevo Corredor Artesanal del Valle del Mezquital.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Santiago de Anaya</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo Gastronómico</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca inauguró el recinto gastronómico para cocineras tradicionales y constató obras en El Cardonal.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erika Gutiérrez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Josefina Rodríguez Zamora, Elizabeth Quintanar Gómez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Reporta Hidalgo cuatro muertes por Covid-19 y una por influenza</Titular>
+		<Contenido>La DGE de la Secretaría de Salud federal informó que Hidalgo acumuló 4 defunciones por Covid-19 en las últimas dos semanas (sumando 25 en el año) y un deceso adicional por influenza estacional, ubicándose en primer lugar nacional en mortalidad acumulada.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Covid 19</Tema_segun_la_fuente>
+		<Sintesis>La entidad hidalguense encabeza la mortalidad acumulada por Covid-19 e influenza durante el presente periodo invernal.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lourdes Naranjo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Presidencia</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Entregan Menchaca y Josefina Rodríguez Centro Gastronómico y Turístico de Santiago de Anaya</Titular>
+		<Contenido>Con una inversión superior a los 25.5 millones de pesos, el gobernador Julio Menchaca Salazar, y la secretaria de Turismo del Gobierno de México, Josefina Rodríguez Zamora, encabezaron la entrega del Centro Gastronómico y Turístico de Santiago de Anaya, como parte de las Rutas de la Transformación en este municipio del Valle del Mezquital. El mandatario estatal precisó que el nuevo espacio beneficiará a más de 2 mil 214 habitantes y permitirá fortalecer una de las tradiciones gastronómicas más representativas de la entidad. Por su parte, Josefina Rodríguez Zamora destacó que Hidalgo fue la entidad donde surgió la primera muestra gastronómica del país, por lo que reconoció su importancia como referente turístico y señaló que ahora cuenta con un espacio digno para las cocineras y los cocineros tradicionales. En tanto, Elizabeth Quintanar Gómez, secretaria de Turismo de Hidalgo, señaló que el Centro Gastronómico representa una oportunidad para empoderar a los cocineros del Valle del Mezquital. El gobernador también rindió cuentas sobre acciones y apoyos por más de 27 millones de pesos y entregó apoyos de programas económicos.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Santiago de Anaya</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo Gastronómico</Tema_segun_la_fuente>
+		<Sintesis>Julio Menchaca y la secretaria de Turismo federal, Josefina Rodríguez, entregaron el Centro Gastronómico y Turístico de Santiago de Anaya con una inversión superior a los 25.5 mdp.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Veida Martínez Miranda</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Turismo, Sedeco</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca, Josefina Rodríguez, Elizabeth Quintanar, Carlos Henkel</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Entrega IMPI registros de marca a 10 empresas hidalguenses</Titular>
+		<Contenido>La Secretaría de Desarrollo Económico de Hidalgo (Sedeco) y el Instituto Mexicano de la Propiedad Industrial (IMPI) entregaron títulos de registro de marca a 10 empresas hidalguenses beneficiarias de la Campaña de Precio Diferencial. Los negocios beneficiados pertenecen a distintos sectores productivos, entre ellos alimentos y bebidas, artículos de papelería y oficina, fabricación de muebles, contenedores no metálicos para almacenamiento o transporte, florería y elaboración de jabones artesanales. El titular de la Sedeco, Carlos Henkel Escorza, destacó que estas acciones brindan certeza jurídica a las unidades económicas locales, previenen el uso indebido de sus marcas y abren nuevas oportunidades de comercialización en mercados nacionales e internacionales. Posteriormente, los titulares de la Sedeco y del IMPI sostuvieron una reunión de trabajo con integrantes del CCEH y de la Coparmex Hidalgo.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Propiedad intelectual</Tema_segun_la_fuente>
+		<Sintesis>Sedeco e IMPI entregaron títulos de registro de marca a 10 empresas hidalguenses para brindar certeza jurídica y fortalecer su comercialización.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Veida Martínez Miranda</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Dependencias_mencionadas>Sedeco, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Carlos Henkel</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Huasca obtiene el mayor reconocimiento turístico entre los Pueblos Mágicos de Hidalgo</Titular>
+		<Contenido>Huasca de Ocampo obtuvo cinco rehiletes, el mayor reconocimiento que otorga la Secretaría de Turismo (Sectur) a los destinos incorporados a la Estrategia Nacional de Pueblos Mágicos. Con este resultado, se convirtió en el único municipio de Hidalgo en alcanzar esta distinción. Este sistema contempla una escala de uno a cinco rehiletes y evalúa el desempeño de los destinos, así como las acciones que desarrollan para fortalecer su actividad turística. Al respecto, Luis Felipe Lugo Salinas, presidente municipal de Huasca de Ocampo, destacó que el municipio ha trabajado en aspectos como la promoción turística y la actualización de su marco normativo. El edil consideró que este reconocimiento representa una oportunidad para gestionar mayores apoyos federales y estatales destinados al desarrollo de infraestructura.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Huasca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos Mágicos</Tema_segun_la_fuente>
+		<Sintesis>Huasca de Ocampo se convirtió en el único municipio de Hidalgo en obtener la máxima distinción de cinco rehiletes otorgada por Sectur.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Berenice Gamboa</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Luis Felipe Lugo Salinas</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Impulsan cultura de inclusión en jornada del CONAFE</Titular>
+		<Contenido>La Secretaría de Bienestar e Inclusión Social (SEBISO) participó en la jornada conmemorativa del Día Internacional de las Personas con Discapacidad, organizada por el Consejo Nacional de Fomento Educativo (CONAFE) en Hidalgo. En ese sentido, Alfonso Flores, titular de la Dirección General de Inclusión para las Personas con Discapacidad, impartió la conferencia "Semana de reflexión: comunidades que incluyen, por un mundo que nos ayude a brillar a todos".</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Apoyo a personas con discapacidad</Tema_segun_la_fuente>
+		<Sintesis>La SEBISO participó en la jornada del Día Internacional de las Personas con Discapacidad organizada por el CONAFE para promover la inclusión educativa y social.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>15</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Bienestar</Dependencia>
+		<Dependencias_mencionadas>CONAFE, SEBISO</Dependencias_mencionadas>
+		<Actores_mencionados>Alfonso Flores</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Suman 98 nuevos espacios libres de humo de tabaco</Titular>
+		<Contenido>Con el reconocimiento de 98 establecimientos como Espacios 100 por ciento Libres de Humo de Tabaco y Emisiones durante 2026, Hidalgo suma 300 entornos certificados en el periodo 2024-2026. La secretaria de Salud de Hidalgo, Vanesa Escalante Arroyo, destacó la protección contra el humo de tabaco para prevenir enfermedades.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Promoción De La Salud</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Salud de Hidalgo entregó reconocimientos a 98 nuevos establecimientos libres de humo de tabaco, alcanzando 300 espacios certificados en la entidad.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Copriseh</Dependencias_mencionadas>
+		<Actores_mencionados>Vanesa Escalante Arroyo, Diana Reyes</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Participarán alumnas de la UPT en mundial de robótica</Titular>
+		<Contenido>Tras obtener el primer lugar en el Torneo Girl Powered México 2025-2026, el equipo "RoboGirls" de la Universidad Politécnica de Tulancingo (UPT) representará a Hidalgo y a México en la 2026 BRICS Skills Competition en Jining, China.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Campeonato de robótica</Tema_segun_la_fuente>
+		<Sintesis>Estudiantes de la Universidad Politécnica de Tulancingo representarán a México en la competencia mundial de robótica BRICS Skills en China.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>18</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>UPT, SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Luz Alondra Cervantes, Janeth Castro, Maricruz Ortiz, Ingrid Maleny Fragoso, Martín Hernández Romo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Entregan Centro Gastronómico y Turístico en Santiago de Anaya</Titular>
+		<Contenido>Con la entrega del Centro Gastronómico y Turístico de Santiago de Anaya, las Rutas de la Transformación regresaron a este municipio del Valle del Mezquital, donde el gobernador Julio Menchaca Salazar e integrantes de su gabinete rindieron cuentas sobre acciones e inversiones superiores a los 27 millones de pesos.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Santiago de Anaya</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo Gastronómico</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca Salazar y la secretaria de Turismo federal encabezaron la inauguración del Centro Gastronómico y Turístico de Santiago de Anaya, con una inversión de 25.5 MDP.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobierno del Estado, Sectur, Sedeco, SSH, DIFH</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Josefina Rodríguez Zamora, Elizabeth Quintanar Gómez, Carlos Henkel Escorza, Danay Saraí Ángeles Hernández, Ricardo Alvizo Contreras</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Inicia capacitación en materia de Violencia Política</Titular>
+		<Contenido>El Instituto Estatal Electoral de Hidalgo (IEEH), en vinculación con el Instituto Hidalguense de las Mujeres (IHM), inició las capacitaciones sobre Violencia Política contra las Mujeres en Razón de Género dirigidas a personal de los Centros LIBRE de 41 municipios.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Hidalgo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Erradicación Violencia De Género</Tema_segun_la_fuente>
+		<Sintesis>El IEEH y el Instituto Hidalguense de las Mujeres iniciaron capacitaciones sobre rutas de atención contra la violencia política de género hacia el proceso electoral 2026-2027.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>IEEH, IHM, Segobh</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Por secuestro exprés en la Ciudad de México lo atoran en Pachuca</Titular>
+		<Contenido>La Unidad Especializada en Combate al Secuestro (UECS) de Hidalgo, en colaboración con la Fiscalía General de Justicia de la Ciudad de México, ejecutó en Pachuca una orden de aprehensión contra H. I. G. O., investigado por un secuestro exprés ocurrido en Iztapalapa en 2019.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Combate Al Secuestro</Tema_segun_la_fuente>
+		<Sintesis>Agentes de la UECS de Hidalgo detuvieron en Pachuca a un sujeto requerido en la Ciudad de México por el delito de secuestro exprés.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>18</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>UECS, PGJEH, FGJCDMX</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Alumnos de CBTis visitan el Instituto de Formación Profesional</Titular>
+		<Contenido>Estudiantes del CBTis 59 realizaron una visita guiada al Instituto de Formación Profesional de Policía en Pachuca para conocer de cerca los procesos de profesionalización y formación policial.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Profesionalización policial</Tema_segun_la_fuente>
+		<Sintesis>Alumnos del CBTis 59 recorrieron las instalaciones del Instituto de Formación Profesional de Policía para conocer las labores de capacitación de los agentes.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>15</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>IFPP, SSPH, CBTis 59</Dependencias_mencionadas>
+		<Actores_mencionados>Amelia Domínguez Rodríguez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Comisión de Búsqueda no ha revisado buzón en Iglesia La Villita</Titular>
+		<Contenido>El rector de la Basílica de Santa María de Guadalupe La Villita, Marciano Reyes García, informó que el Buzón de la Paz permanece a la espera de que la Comisión Estatal de Búsqueda de Personas determine la fecha para su apertura y revisión de aportaciones.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Búsqueda de personas</Tema_segun_la_fuente>
+		<Sintesis>El rector de La Villita, Marciano Reyes, informó que la Comisión Estatal de Búsqueda aún no define fecha para abrir el Buzón de la Paz, instalado para recabar datos sobre personas desaparecidas.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erick Perales</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>CBPEH</Dependencias_mencionadas>
+		<Actores_mencionados>Marciano Reyes García</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Desaparecen cien en el Valle de Tulancingo</Titular>
+		<Contenido>Un recuento periodístico contabilizó 100 fichas de búsqueda de personas desaparecidas en la región Tulancingo durante 2026 hasta el 1 de diciembre, concentrándose 79 reportes en el municipio de Tulancingo de Bravo.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Personas desaparecidas</Tema_segun_la_fuente>
+		<Sintesis>Un conteo periodístico contabilizó 100 fichas de búsqueda emitidas en la región Tulancingo en lo que va de 2026, abarcando a 51 mujeres y 49 hombres.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Karen Aicitel Lira</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>CBPEH, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Eiza González Espinoza, José Ángel Espejel</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Abre recinto culinario en Santiago de Anaya</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar y la secretaria de Turismo federal, Josefina Rodríguez Zamora, inauguraron el Centro Gastronómico y Turístico de Santiago de Anaya con una inversión superior a 25.5 mdp, como parte de las Rutas de la Transformación.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Santiago de Anaya</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo Gastronómico</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca Salazar y la titular de Turismo federal, Josefina Rodríguez, entregaron el Centro Gastronómico y Turístico en Santiago de Anaya para beneficiar a más de 2 mil habitantes y preservar la cocina tradicional del Valle del Mezquital.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Turismo, Sedeco, SSH, DIFH</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Josefina Rodríguez Zamora, Elizabeth Quintanar Gómez, Carlos Henkel Escorza, Vanesa Escalante Arroyo, Ricardo Alvizo Contreras, Danay Saraí Ángeles Hernández</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Van a demoler primaria en Tulancingo; edificarán otra</Titular>
+		<Contenido>El titular de la SEPH, Natividad Castrejón, anunció que la primaria Aquiles Serdán en Tulancingo presenta daños estructurales por lo que será demolida y reconstruida, durando el proceso aproximadamente un ciclo escolar.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Infraestructura escolar</Tema_segun_la_fuente>
+		<Sintesis>La SEPH comunicó la demolición y reconstrucción de la primaria Aquiles Serdán en Tulancingo por fallas estructurales, implementando alternativas de reubicación o clases a distancia durante el ciclo escolar.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Octavio Jaimes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Equipo de ajedrez viaja a Brasil con tulancinguenses</Titular>
+		<Contenido>El ajedrecista tulancinguense Luis Ernesto García de Dios dirigirá a la selección mexicana en la Gimnasiada Mundial ISF 2026 en Brasil, delegación que integra a las atletas Citlalli Hurtado y Stephanie Romero.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Deportes</Tema_segun_la_fuente>
+		<Sintesis>El técnico hidalguense Luis Ernesto García de Dios y las atletas Citlalli Hurtado y Stephanie Romero integran la selección mexicana de ajedrez que competirá en la Gimnasiada Mundial escolar en Río de Janeiro.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Octavio Jaimes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>Inhide</Dependencias_mencionadas>
+		<Actores_mencionados>Luis Ernesto García de Dios, Citlalli Hurtado Montiel, Stephanie Danile Romero Rosas</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>MODIFICARÁN BAJO PUENTE QUE CONECTA CON LA ZONA PLATEADA</Titular>
+		<Contenido>La Sipdus publicó licitación para remodelar el bajo puente del bulevar Felipe Ángeles hacia Zona Plateada con concreto hidráulico, señalización y cruces peatonales.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Obras De Infraestructura</Tema_segun_la_fuente>
+		<Sintesis>Anuncian licitación para reconfigurar el retorno vehicular y puente peatonal de conexión hacia Zona Plateada en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>AMPLIARÁN ACCESO AL CENTRO MINERO CON OBRA DE 60 DÍAS</Titular>
+		<Contenido>La Sipdus licita la ampliación del acceso al Centro Minero en Pachuca, proyecto que contempla pavimentación con concreto, alumbrado solar y reubicación de especies vegetales.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Centro Minero</Tema_segun_la_fuente>
+		<Sintesis>Sipdus iniciará obras para ampliar el acceso vial del Centro Minero en Pachuca con plazo de ejecución de 60 días.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>18</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>ACUSAN FALTA DE MEDICAMENTOS Y DE ANÁLISIS EN CENTRO DE SALUD</Titular>
+		<Contenido>Pacientes del Centro de Salud Horacio Camargo en Huejutla denunciaron desabasto de fármacos y la falta de estudios de laboratorio, viéndose obligados a pagar en clínicas privadas.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Huejutla</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Abasto De Medicamentos</Tema_segun_la_fuente>
+		<Sintesis>Usuarios del Centro de Salud de Huejutla exigen el reabastecimiento de insumos médicos y la reactivación de servicios de análisis clínicos.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>18</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Salomón Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>RECIBEN 12 MIL DOCENTES CONSTANCIAS</Titular>
+		<Contenido>El Instituto Hidalguense de Educación entregó constancias de formación continua del Prodep 2026 a más de 12 mil docentes para apoyar su desarrollo profesional.</Contenido>
+		<Fecha_de_publicacion>2026-12-02</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Capacitación docente</Tema_segun_la_fuente>
+		<Sintesis>Entregan constancias de capacitación continua a maestras y maestros de Hidalgo dentro de las acciones formativas del Prodep.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>18</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez</Actores_mencionados>
+	</Nota>
+</NotasRadio>
