@@ -9,6 +9,24 @@
 		<Liga>2</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Impresiones>39786</Impresiones>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Fiestas decembrinas</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca inició el programa “Hidalgo Mágico” con una inversión de 29.8 mdp en el Parque Cultural Hidalguense; previamente, el secretario de Gobierno Guillermo Olivares encabezó el encendido del árbol navideño en Plaza Juárez.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Socorro Ávila</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, OSEH, Gobierno</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Guillermo Olivares Reyna</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -19,6 +37,24 @@
 		<Liga>3</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Impresiones>39786</Impresiones>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Respaldo a funcionario</Tema_segun_la_fuente>
+		<Sintesis>Personal de Radio y Televisión de Hidalgo respaldó al director Carlos Barra ante quejas laborales y acusó a la directora administrativa, mientras Contraloría investiga.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Socorro Ávila</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, CDHEH, Contraloría</Dependencias_mencionadas>
+		<Actores_mencionados>Carlos Barra Moulain, Isela Guadalupe Espinoza, Gerardo Islas Muñoz, Julio Menchaca Salazar</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -29,6 +65,25 @@
 		<Liga>4</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Impresiones>39786</Impresiones>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Campeonato de robótica</Tema_segun_la_fuente>
+		<Sintesis>Alumnas del Conalep Tulancingo representan a México en el certamen internacional BRICS Skills Competition 2026 en China con proyectos de inteligencia artificial.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Angélica Sánchez Castelán, Paola Aguilar Flores, Luis Eugenio Cabrera Ortega, Abel Rojo Muñoz</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -39,6 +94,22 @@
 		<Liga>4</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Obras De Infraestructura</Tema_segun_la_fuente>
+		<Sintesis>Sipdus registra un avance significativo en las obras de reconstrucción de infraestructura carretera y servicios básicos en 28 municipios afectados por desastres climáticos.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Teodoro Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -49,6 +120,24 @@
 		<Liga>4</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Promoción De La Salud</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Salud de Hidalgo recibió la certificación federal por acumular 27 años sin transmisión autóctona de paludismo.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH</Dependencias_mencionadas>
+		<Actores_mencionados>Vanesa Escalante</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -59,6 +148,23 @@
 		<Liga>5</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Inteligencia Artificial</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Educación Pública de Hidalgo capacita a maestros de educación básica en el uso de IA y herramientas digitales en el aula.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Miriam Avilés</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Nancy Adriana León</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -69,6 +175,24 @@
 		<Liga>6</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Fiestas decembrinas</Tema_segun_la_fuente>
+		<Sintesis>El gobierno estatal inicia actividades navideñas en Pachuca con 57 funciones gratuitas del espectáculo Vie de Cirque.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Oficialía Mayor</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca, Edgar Orlando Ángeles</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -79,6 +203,24 @@
 		<Liga>6</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Impulso Al Turismo</Tema_segun_la_fuente>
+		<Sintesis>Secturh reúne a empresarios de parques acuáticos para impulsar la digitalización, seguridad y nuevos modelos de negocio en el sector turístico.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar, Salvador Navarrete</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -89,6 +231,24 @@
 		<Liga>9</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Vida Saludable</Tema_segun_la_fuente>
+		<Sintesis>El Sistema DIF Hidalgo llevó a cabo el Congreso de Rehabilitación reuniendo a profesionales para presentar avances científicos y tecnológicos en atención física.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>DIFH</Dependencia>
+		<Dependencias_mencionadas>DIFH</Dependencias_mencionadas>
+		<Actores_mencionados>Edda Vite, Ricardo Enrique Alvizo</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -99,6 +259,23 @@
 		<Liga>9</Liga>
 		<Municipio>Mixquiahuala</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Apoyo a adultos mayores</Tema_segun_la_fuente>
+		<Sintesis>El IAAMEH otorga apoyos de movilidad a adultos mayores del municipio de Mixquiahuala para mejorar sus condiciones de vida.</Sintesis>
+		<Jerarquia_de_la_nota>Relleno</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Bienestar</Dependencia>
+		<Dependencias_mencionadas>Bienestar</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresiones locales</Canal>
@@ -109,6 +286,21 @@
 		<Liga>3</Liga>
 		<Municipio>Estatal</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Covid 19</Tema_segun_la_fuente>
+		<Sintesis>Hidalgo lidera el número de muertes acumuladas por covid-19 en el país con 25 decesos, además de registrar cuatro por influenza estacional.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Nathali González</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
 	</Nota>
 	<Nota>
 		<Canal>Impresiones locales</Canal>
@@ -119,6 +311,22 @@
 		<Liga>3</Liga>
 		<Municipio>Estatal</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>MUERTE MATERNA</Tema_segun_la_fuente>
+		<Sintesis>Las muertes maternas en Hidalgo alcanzaron nueve casos en 2026, rebasando las seis registradas en 2025, concentrándose la mayoría en IMSS-Bienestar.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Nathali González</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>IMSS-Bienestar</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresiones locales</Canal>
@@ -129,6 +337,22 @@
 		<Liga>18</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Reportaje</Genero_periodistico>
+		<Tema_segun_la_fuente>Divulgación científica</Tema_segun_la_fuente>
+		<Sintesis>El Dinoparque del Museo El Rehilete consolida su oferta recreativa y educativa con más de 40 reproducciones de dinosaurios a escala real.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Benjamín H. V.</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>DIFH</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -139,6 +363,23 @@
 		<Liga>2</Liga>
 		<Municipio>Singuilucan</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos con sabor</Tema_segun_la_fuente>
+		<Sintesis>Hidalgo incorporó a Singuilucan y La Misión al programa Pueblos con Sabor por el pulque y el chile rayado, sumando 39 municipios distinguidos.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Berenice Gamboa</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar, Yazmín Dávila López, Ibsan Israel Villeda Villeda</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -149,6 +390,23 @@
 		<Liga>2</Liga>
 		<Municipio>Estatal</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Atlas de Riesgos</Tema_segun_la_fuente>
+		<Sintesis>Protección Civil estatal prevé que los 84 municipios de Hidalgo cuenten con atlas de riesgo actualizado para 2028; actualmente 65 municipios disponen del documento.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Berenice Gamboa</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, PC</Dependencias_mencionadas>
+		<Actores_mencionados>Román Bernal Díaz</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -159,6 +417,23 @@
 		<Liga>3</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Campeonato de robótica</Tema_segun_la_fuente>
+		<Sintesis>El equipo "RoboGirls" de la UPT representará a México en la 2026 BRICS Skills Competition en China tras ganar el certamen Girl Powered México.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, UPT</Dependencias_mencionadas>
+		<Actores_mencionados>Luz Alondra Cervantes Alcalá, Janeth Castro Guerrero, Maricruz Ortiz Escorcia, Ingrid Maleny Fragoso Figueroa, Martín Hernández Romo, Felipe Olimpo Durán Rocha, Julio Menchaca, Natividad Castrejón</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -169,6 +444,23 @@
 		<Liga>3</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos Mágicos</Tema_segun_la_fuente>
+		<Sintesis>Hidalgo recibió la estafeta para que la Feria de Pachuca sea sede del Encuentro Nacional de Pueblos Mágicos 2027, según confirmó la Secretaría de Turismo estatal.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Berenice Gamboa</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresiones locales</Canal>
@@ -179,6 +471,21 @@
 		<Liga>4</Liga>
 		<Municipio>Santiago Tulantepec</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Obras De Infraestructura</Tema_segun_la_fuente>
+		<Sintesis>La SIPDUS emitió la licitación EO-SIPDUS-N218-2026 para la reconstrucción con concreto hidráulico de la carretera Santiago Tulantepec-Tulancingo, cuya primera etapa iniciará el 31 de diciembre con un plazo de 60 días.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Nathali González</Autor>
+		<Tipo_de_autor>Reportera</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
 	</Nota>
 	<Nota>
 		<Canal>Impresiones locales</Canal>
@@ -189,6 +496,24 @@
 		<Liga>18</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Vida Saludable</Tema_segun_la_fuente>
+		<Sintesis>El titular del IHE Natividad Castrejón encabezó el Congreso Estatal de Consolidación de la Estrategia Vive Saludable, Vive Feliz, destacando que las Jornadas de Salud Escolar beneficiaron a 3 mil escuelas primarias.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SSH, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón, Julio Menchaca Salazar, Leyza Fernández Vega, José Nereo Lugo Moreno, Jesús Ernesto Gómez Pananá, Jorge Luis Zendejas Villanueva, José Antonio Dorbecker Castillo, Rosario Sánchez Ramos</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresiones locales</Canal>
@@ -199,6 +524,23 @@
 		<Liga>19</Liga>
 		<Municipio>Santiago de Anaya</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos con sabor</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Turismo entregó los nombramientos de Pueblos con Sabor a Singuilucan (por el pulque) y La Misión (por el chile rayado) durante el Encuentro Estatal de Cocineras Tradicionales, sumando 39 municipios.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Dulce Castillo</Autor>
+		<Tipo_de_autor>Reportera</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar Gómez, Yazmín Dávila López, Israel Villeda Villeda</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -209,6 +551,23 @@
 		<Liga>3</Liga>
 		<Municipio>Lolotla</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Ficha De Búsqueda</Tema_segun_la_fuente>
+		<Sintesis>La Comisión de Búsqueda de Personas de Hidalgo extendió la alerta de búsqueda del menor Dorian Kaleb Chiu Arroyo hacia embajadas sudamericanas tras recibir un posible reporte.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Alejandro Reyes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>CBPEH, SSPH, Guardia Nacional</Dependencias_mencionadas>
+		<Actores_mencionados>José Francisco García Reyes, Dorian Kaleb Chiu Arroyo</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -219,6 +578,23 @@
 		<Liga>4</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>Semarnath desplegará patrullas ambientales con carácter preventivo durante el invierno para concientizar a los automovilistas sobre la verificación vehicular antes de aplicar sanciones en 2027.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Miriam Avilés</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
+		<Actores_mencionados>Mónica Mixtega Trejo</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -229,6 +605,23 @@
 		<Liga>5</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Entrega de reconocimientos</Tema_segun_la_fuente>
+		<Sintesis>Coparmex Hidalgo entregó una distinción a la empresa Hercom por su patrocinio y apoyo continuo al desarrollo de proyectos productivos en la entidad.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Eloy Martínez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sedeco</Dependencia>
+		<Dependencias_mencionadas>Coparmex</Dependencias_mencionadas>
+		<Actores_mencionados>Marisela Pérez, Raúl Martínez, Luis Fernando Garrido</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -239,6 +632,24 @@
 		<Liga>6</Liga>
 		<Municipio>Actopan</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Villa Navideña</Tema_segun_la_fuente>
+		<Sintesis>Cientos de familias asistieron a la inauguración de la Villa Navideña y encendido del árbol en Actopan, acompañadas por autoridades municipales y estatales.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Ayuntamiento, Segobh, SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Imelda Cuéllar Cano, Guillermo Olivares Reyna, Natividad Castrejón</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -249,6 +660,23 @@
 		<Liga>8</Liga>
 		<Municipio>Tula</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Búsqueda de personas</Tema_segun_la_fuente>
+		<Sintesis>La CBPEH colocarás buzones anónimos en recintos religiosos de Tula y otros municipios para recabar datos útiles en la localización de personas desaparecidas.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>CBPEH</Dependencias_mencionadas>
+		<Actores_mencionados>Francisco García Reyes</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -259,6 +687,22 @@
 		<Liga>4</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>26435</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>Llama Semarnath a automovilistas hidalguenses a realizar la verificación vehicular en tiempo para evitar multas y contribuir a la calidad del aire.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Omar Santiago</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -269,6 +713,22 @@
 		<Liga>8</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>26435</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Parque Cultural Hidalguense</Tema_segun_la_fuente>
+		<Sintesis>Registra alta afluencia de visitantes el Parque Cultural Hidalguense con motivo de las actividades familiares y espectáculos de Hidalgo Mágico.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Fernanda Huerta</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, DIFH</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -279,6 +739,23 @@
 		<Liga>14</Liga>
 		<Municipio>Singuilucan</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>26435</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Noticia</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos con sabor</Tema_segun_la_fuente>
+		<Sintesis>Otorgan el distintivo gastronómico Pueblo con Sabor a Singuilucan y La Misión por la preservación del maguey, el pulque y la cocina tradicional.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Omar Santiago</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar, Yazmín Dávila López, Ibsan Israel</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -289,6 +766,23 @@
 		<Liga>4</Liga>
 		<Municipio>Ixmiquilpan</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Búsqueda de personas</Tema_segun_la_fuente>
+		<Sintesis>La CBPEH instala Buzones de la Paz en templos religiosos para recibir datos anónimos sobre personas desaparecidas.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lorena Rosas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>CBPEH</Dependencias_mencionadas>
+		<Actores_mencionados>Francisco García Reyes</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -299,6 +793,22 @@
 		<Liga>4</Liga>
 		<Municipio>Estatal</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Feminicidio</Tema_segun_la_fuente>
+		<Sintesis>La PGJEH abrió cinco investigaciones por feminicidio consumado y tres por grado de tentativa entre enero y octubre de 2026.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lorena Rosas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, SESNSP</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -309,6 +819,23 @@
 		<Liga>5</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Fiestas decembrinas</Tema_segun_la_fuente>
+		<Sintesis>Autoridades estatales inauguraron las celebraciones navideñas en el Parque Cultural Hidalguense con espectáculos y atracciones gratuitas.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Ricardo Calleja</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>DIFH, Segobh</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca, Edda Vite, Jorge Reyes, Guillermo Olivares Reyna</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -319,6 +846,24 @@
 		<Liga>6</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>Semarnath desplegó unidades de patrullaje ambiental para supervisar el cumplimiento de la verificación vehicular y reducir emisiones.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
+		<Actores_mencionados>Mónica Mixtega Trejo</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -329,6 +874,24 @@
 		<Liga>6</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Divulgación científica</Tema_segun_la_fuente>
+		<Sintesis>Hidalgo presentó en China el modelo educativo basado en habilidades STEM y laboratorios de formación práctica.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, UPT</Dependencias_mencionadas>
+		<Actores_mencionados>Felipe Durán Rocha, Natividad Castrejón</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -339,6 +902,22 @@
 		<Liga>9</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Combate Al Narcomenudeo</Tema_segun_la_fuente>
+		<Sintesis>Tulancingo acumuló 73 carpetas de investigación por delito de narcomenudeo durante los primeros nueve meses de 2026.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Mirely Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>SESNSP, PGJEH</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -349,6 +928,23 @@
 		<Liga>10</Liga>
 		<Municipio>Singuilucan</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos con sabor</Tema_segun_la_fuente>
+		<Sintesis>Singuilucan y La Misión se incorporaron a la lista de 39 municipios declarados Pueblos con Sabor en Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erika Gutiérrez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Porfiria Rodríguez Cadena</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -359,6 +955,23 @@
 		<Liga>2</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>La Semarnath iniciará operativos con cuatro Patrullas Ambientales en vialidades de Hidalgo para vigilar emisiones contaminantes y revisar hologramas de verificación vigentes.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Marco Cerón</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
+		<Actores_mencionados>Mónica Mixtega</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -369,6 +982,23 @@
 		<Liga>2</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Divulgación científica</Tema_segun_la_fuente>
+		<Sintesis>La UPT representó a Hidalgo en el BRICS Skills Competition 2026 en China, donde expuso el modelo de educación tecnológica y laboratorios STEM impulsados en la entidad.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Marco Cerón</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, UPT</Dependencias_mencionadas>
+		<Actores_mencionados>Felipe Durán, Natividad Castrejón, Julio Menchaca</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -379,6 +1009,23 @@
 		<Liga>2</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>La Semarnath iniciará operativos con cuatro Patrullas Ambientales en vialidades de Hidalgo para vigilar emisiones contaminantes y revisar hologramas de verificación vigentes.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Marco Cerón</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
+		<Actores_mencionados>Mónica Mixtega</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -389,6 +1036,23 @@
 		<Liga>2</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Divulgación científica</Tema_segun_la_fuente>
+		<Sintesis>La UPT representó a Hidalgo en el BRICS Skills Competition 2026 en China, donde expuso el modelo de educación tecnológica y laboratorios STEM impulsados en la entidad.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Marco Cerón</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, UPT</Dependencias_mencionadas>
+		<Actores_mencionados>Felipe Durán, Natividad Castrejón, Julio Menchaca</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -399,6 +1063,24 @@
 		<Liga>1</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>La Semarnath inició operativos preventivos con cuatro Patrullas Ambientales para vigilar que los vehículos cuenten con verificación vigente y reducir emisiones.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portadas</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
+		<Actores_mencionados>Mónica Mixtega</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -409,6 +1091,23 @@
 		<Liga>5</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Abasto De Medicamentos</Tema_segun_la_fuente>
+		<Sintesis>Cofepris alertó sobre la comercialización ilegal en internet de dos lotes de Biktarvy, antirretroviral sustraído de la cadena de suministro del sector salud.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Oscar Raúl Pérez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Cofepris</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -419,6 +1118,24 @@
 		<Liga>6</Liga>
 		<Municipio>Singuilucan</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos con sabor</Tema_segun_la_fuente>
+		<Sintesis>Singuilucan y La Misión recibieron el distintivo estatal Pueblos con Sabor por la tradición pulquera y la producción de chile rayado, respectivamente.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Secturh</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar, Yazmín Dávila, Ibsan Israel Villeda</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -429,6 +1146,24 @@
 		<Liga>7</Liga>
 		<Municipio>Santiago de Anaya</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Cocineras Tradicionales</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Turismo realizó el Encuentro Estatal de Cocineras Tradicionales en el Centro Gastronómico de Santiago de Anaya con representantes de nueve municipios.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Secturh</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -439,6 +1174,22 @@
 		<Liga>8</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Recuperación De Vehículos Robados</Tema_segun_la_fuente>
+		<Sintesis>Agentes policiales recuperaron cinco motocicletas con reporte de robo en Tulancingo y detuvieron a un sujeto de 23 años vinculado con los ilícitos.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -449,6 +1200,23 @@
 		<Liga>3</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apps de transporte</Tema_segun_la_fuente>
+		<Sintesis>La Alianza Estatal de Transportistas propone licitar una aplicación digital propia para el gremio de taxistas en Hidalgo, cobrando por servicio en lugar de cuotas mensuales.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot</Dependencias_mencionadas>
+		<Actores_mencionados>Simón Espinoza Juárez</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -459,6 +1227,23 @@
 		<Liga>4</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Fiestas decembrinas</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca Salazar y Edda Vite inauguraron las festividades decembrinas Hidalgo Mágico en el Parque Cultural Hidalguense, las cuales incluirán espectáculos y actividades gratuitas hasta enero.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>DIFH, Segobh, Ayuntamiento, Congreso, Turismo</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Edda Vite Ramos, Guillermo Olivares, Jorge Reyes, Mariana Mayén, Andrés Velázquez, Liz Quintanar, Ricardo Alvizo</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -469,6 +1254,23 @@
 		<Liga>5</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Infraestructura escolar</Tema_segun_la_fuente>
+		<Sintesis>La SEPH anunció que la primaria Aquiles Serdán en Tulancingo será demolida y reconstruida totalmente debido a daños estructurales, por lo que sus alumnos serán reubicados temporalmente.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Octavio Jaimes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -479,6 +1281,22 @@
 		<Liga>5</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>Habitantes y automovilistas de Tulancingo convocan en redes sociales a no realizar la verificación vehicular obligatoria como protesta por las pésimas condiciones de calles y carreteras llenas de baches.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Karen Aicitel</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -489,6 +1307,23 @@
 		<Liga>5</Liga>
 		<Municipio>Tulancingo</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Campeonato de robótica</Tema_segun_la_fuente>
+		<Sintesis>Alumnas del Conalep Tulancingo viajan a China para representar a México en la BRICS Skills Competition 2026 en el área de inteligencia incorporada y robótica.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Conalep</Dependencias_mencionadas>
+		<Actores_mencionados>Angélica Sánchez Castelán, Paola Aguilar Flores, Luis Eugenio Cabrera Ortega, Abel Rojo Muñoz, Julio Menchaca Salazar, Natividad Castrejón Valdez</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -499,6 +1334,23 @@
 		<Liga>5</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Delitos servidores públicos</Tema_segun_la_fuente>
+		<Sintesis>Tania Meza urgió a la SSPH y a la Contraloría a aclarar cómo un exdirector de Protección Civil conservaba un radio policial robado desde 2020.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Luis Godínez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, Contraloría, Ayuntamiento de Pachuca</Dependencias_mencionadas>
+		<Actores_mencionados>Tania Meza, Sergio Baños, Alfonso R. M.</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -509,6 +1361,23 @@
 		<Liga>6</Liga>
 		<Municipio>Huasca</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Pueblos Mágicos</Tema_segun_la_fuente>
+		<Sintesis>Sectur otorga la máxima calificación a Huasca de Ocampo en el marco de sus 25 años como Pueblo Mágico.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lizania Zavala</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Sectur, Secretaría de Turismo de Hidalgo</Dependencias_mencionadas>
+		<Actores_mencionados>Elizabeth Quintanar</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -519,6 +1388,22 @@
 		<Liga>7</Liga>
 		<Municipio>Pachuca</Municipio>
 		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Violencia familiar</Tema_segun_la_fuente>
+		<Sintesis>Cifras del SESNSP indican que 1,787 hombres y 5,758 mujeres sufrieron violencia familiar en Hidalgo durante los primeros diez meses del año.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, SESNSP</Dependencias_mencionadas>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -529,6 +1414,23 @@
 		<Liga>7</Liga>
 		<Municipio>Actopan</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Villa Navideña</Tema_segun_la_fuente>
+		<Sintesis>Actopan enciende sus atracciones decembrinas con la presencia del secretario de Gobierno, Guillermo Olivares, y del titular de SEPH, Natividad Castrejón.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, SEPH, Ayuntamiento de Actopan</Dependencias_mencionadas>
+		<Actores_mencionados>Imelda Cuéllar, Guillermo Olivares Reyna, Natividad Castrejón</Actores_mencionados>
 	</Nota>
 	<Nota>
 		<Canal>Impresos locales</Canal>
@@ -539,5 +1441,22 @@
 		<Liga>8</Liga>
 		<Municipio>San Salvador</Municipio>
 		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Infraestructura escolar</Tema_segun_la_fuente>
+		<Sintesis>Comunidad escolar de Santa María Amajac festeja medio siglo de historia y destaca las aportaciones del egresado Alan Mijail Hernández.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Congreso de Hidalgo</Dependencias_mencionadas>
+		<Actores_mencionados>Alan Mijail Hernández</Actores_mencionados>
 	</Nota>
 </NotasRadio>
