@@ -1,0 +1,1288 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<NotasRadio xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Acumulan vecinos casi 15 días sin agua</Titular>
+		<Contenido>Habitantes de la avenida Magisterio, en la colonia Piracantos de Pachuca, denunciaron que llevan casi 15 días sin suministro de agua potable desde el 2 de diciembre, tras una fuga provocada durante una obra en la avenida Uno que llevó a Caasim a cerrar una válvula que abastece a 42 viviendas. Los afectados señalaron que ni Caasim ni la constructora asumen responsabilidad, no les han enviado pipas y han tenido que comprar garrafones o pagar pipas particulares de alrededor de mil 600 pesos, además de recibir recibos con importes elevados.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Abasto De Agua</Tema_segun_la_fuente>
+		<Sintesis>Vecinos de la colonia Piracantos en Pachuca cumplen casi 15 días sin agua potable tras el cierre de una válvula por Caasim y exigen el restablecimiento del servicio y envío de pipas.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Fernanda Huerta</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Anuncian reparación de paradas de Tuzobús</Titular>
+		<Contenido>El Sistema de Transporte Metropolitano de Hidalgo informó que la estación Plaza Juárez del Tuzobús suspendió operaciones desde el lunes 7 de diciembre hasta nuevo aviso por trabajos de sellado e impermeabilización en su techumbre, habilitando la estación Parque del Maestro como parada alternativa para servicios Exprés. El oficial mayor, Edgar Orlando Ángeles Pérez, señaló previamente que la rehabilitación de las 36 estaciones del Tuzobús comenzará antes del 15 de diciembre tras concluir la licitación.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Rehabilitación estaciones Tuzobús</Tema_segun_la_fuente>
+		<Sintesis>La estación Plaza Juárez del Tuzobús permanecerá cerrada por impermeabilización, previo al inicio de la rehabilitación de 36 estaciones del sistema antes del 15 de diciembre.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Blanca Soriano</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Oficialía Mayor</Dependencias_mencionadas>
+		<Actores_mencionados>Edgar Orlando Ángeles Pérez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>SEPH prepara cambios ante auge del humanismo digital e industria 4.0</Titular>
+		<Contenido>La Secretaría de Educación Pública de Hidalgo (SEPH) presentó las conclusiones del ejercicio de consulta Saber-nos Hidalgo, con la participación de más de 9 mil estudiantes en siete regiones. El titular Natividad Castrejón Valdez destacó que se priorizarán áreas como mecatrónica, ciberseguridad, innovación tecnológica, inteligencia artificial y atención socioemocional.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Foro educativo</Tema_segun_la_fuente>
+		<Sintesis>La SEPH presentó las conclusiones de Saber-nos Hidalgo, con más de 9 mil estudiantes participantes, para orientar el modelo educativo hacia la industria 4.0 y el humanismo digital.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Juventudes presentan más de 200 propuestas para redefinir educación</Titular>
+		<Contenido>Durante el cierre de Encuentros Conocer(nos) Hidalgo 2026, más de 9 mil estudiantes de siete regiones presentaron más de 200 propuestas agrupadas en tres ejes estratégicos sobre educación, empleo, preservación de lenguas originarias, innovación y desarrollo regional. Participaron voceros juveniles y autoridades educativas.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Foros de consulta</Tema_segun_la_fuente>
+		<Sintesis>Estudiantes de siete regiones de Hidalgo presentaron más de 200 propuestas educativas, productivas y culturales al cierre de Encuentros Conocer(nos) Hidalgo 2026.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Adela Garmez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Blanca Paloma Soto, Samuel López Luciano</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Nafin apoyará proyectos de emprendimiento</Titular>
+		<Contenido>Nacional Financiera (Nafin) firmó un convenio de colaboración con la SEPH para acompañar a estudiantes y jóvenes emprendedores con asesoría en registro de marcas, patentes y educación financiera. El secretario Natividad Castrejón destacó 34 proyectos presentados y el gobernador Julio Menchaca Salazar afirmó que las propuestas servirán como base para futuras políticas públicas.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apoyo a emprendedores</Tema_segun_la_fuente>
+		<Sintesis>Nafin y la SEPH firmaron un convenio para apoyar proyectos juveniles de emprendimiento; el gobernador Julio Menchaca aseguró que las propuestas serán base de futuras acciones.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Víctor Manuel Sandoval, Natividad Castrejón Valdez, Julio Menchaca Salazar</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Trabajadores del sector salud acusan descuentos vinculados con financiera</Titular>
+		<Contenido>Alrededor de 110 trabajadores del sector salud transferidos al esquema IMSS-Bienestar en Hidalgo denunciaron descuentos vía nómina de entre mil y 5 mil pesos derivados del concurso mercantil de la empresa Promobien, antes Famsa. Reprocharon falta de respaldo de la Sección 20 del SNTSA encabezada por Sonia Ocampo Chapa y pidieron la intervención del gobernador Julio Menchaca y de la secretaria de Salud, Vanesa Escalante Arroyo.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>17</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>IMSS-Bienestar</Tema_segun_la_fuente>
+		<Sintesis>Cerca de 110 trabajadores de salud transferidos a IMSS-Bienestar denunciaron descuentos ilegales de Promobien y pidieron intervención del gobernador y la SSH.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Nathali González</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Presidencia, PGJEH, Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Lidia Herrera Ángeles, Sonia Ocampo Chapa, Julio Menchaca Salazar, Vanesa Escalante Arroyo</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Vinculan a proceso a dos por feminicidio de Dania Nallely</Titular>
+		<Contenido>Un juez de control dictó vinculación a proceso contra un hombre y una mujer (G. H. H. y L. O. G.) por su probable responsabilidad en el feminicidio de Dania Nallely Acevedo López, cuyo cuerpo fue localizado el 27 de noviembre en la colonia Santa Julia en Pachuca tras desaparecer en Mineral de la Reforma. Permanecerán en prisión preventiva oficiosa.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>18</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Proceso Por Feminicidio</Tema_segun_la_fuente>
+		<Sintesis>La PGJEH obtuvo vinculación a proceso y prisión preventiva oficiosa contra dos personas por el feminicidio de Dania Nallely Acevedo López en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Dulce Castillo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Dania Nallely Acevedo López</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Alerta ambiental en centro del país afecta a Pachuca</Titular>
+		<Contenido>La calidad del aire en Pachuca acumula cerca de siete días en niveles malos por partículas suspendidas (PM10) y ozono, informó la Semarnath, que exhortó a grupos sensibles a evitar actividades al aire libre. El deterioro se asocia a inversiones térmicas invernales y a la contingencia ambiental Fase I en la ZMVM.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>19</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Calidad del aire</Tema_segun_la_fuente>
+		<Sintesis>Semarnath reiteró el llamado preventivo en Pachuca tras siete días de mala calidad del aire por PM10 y ozono durante la temporada invernal.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Nathali González</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Va estado por educación para nueva dinámica de desarrollo</Titular>
+		<Contenido>La llegada de nuevas inversiones industriales y los proyectos de desarrollo económico que se perfilan para Hidalgo colocan al sistema educativo ante el desafío de formar profesionistas con las competencias que demandará el mercado laboral, pero también de evitar que el crecimiento profundice las desigualdades entre las regiones y comprometa su patrimonio natural y cultural. Esa es una de las principales reflexiones que surgieron de los foros regionales Saber-nos Hidalgo, una iniciativa de la Secretaría de Educación Pública para evaluar si la formación académica responde a las necesidades actuales y futuras de la entidad. El secretario Natividad Castrejón Valdez explicó que el ejercicio también busca revisar los resultados de una inversión acumulada de aproximadamente 160 mil millones de pesos en educación durante los últimos cuatro años. En el ámbito académico, uno de los primeros ajustes se concentra en la educación superior y la SEPH ha actualizado 61 programas académicos ante la demanda de perfiles en farmacéutica, aeronáutica, mecatrónica e inteligencia artificial, además de enfrentar la fuga de talento hacia otras entidades.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Foro educativo</Tema_segun_la_fuente>
+		<Sintesis>A través de los foros Saber-nos Hidalgo, la SEPH evalúa una inversión acumulada de 160 mil mdp y actualiza 61 programas académicos para responder a la demanda industrial y frenar la fuga de talento.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>24</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Miguel Ángel Puértolas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Certificarán las competencias para el trabajo</Titular>
+		<Contenido>Los estudiantes que egresen en 2027 de las universidades politécnicas, tecnológicas y de los institutos tecnológicos descentralizados de Hidalgo tendrán, además de su título profesional y la acreditación del idioma inglés, al menos una certificación oficial sin costo de competencias laborales relacionada con su carrera. El programa se desarrollará mediante un convenio con el Consejo Nacional de Normalización y Certificación de Competencias Laborales (Conocer) y contará con financiamiento de Bancomext, informó el secretario de Educación Pública de Hidalgo, Natividad Castrejón Valdez, quien explicó que los alumnos podrán cursar la certificación durante el último cuatrimestre de sus estudios profesionales.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Certificación</Tema_segun_la_fuente>
+		<Sintesis>Egresados de 2027 de universidades politécnicas y tecnológicas de Hidalgo obtendrán sin costo una certificación oficial de competencias laborales mediante convenio con Conocer y financiamiento de Bancomext.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Miguel Ángel Puértolas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Conocer, Bancomext</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Rectoría de la UPE retomará trato de compra de terreno</Titular>
+		<Contenido>La rectoría de la Universidad Politécnica de la Energía (UPE), en coordinación con la Subsecretaría de Educación Media Superior y Superior, será la encargada de iniciar con el proceso de negociación para la adquisición de una parte del terreno que actualmente ocupa en la colonia Ignacio Zaragoza, municipio de Tula de Allende. Así lo señaló Natividad Castrejón Valdez, secretario de Educación Pública de Hidalgo (SEPH), quien destacó que una vez que concluyó parte del proceso jurídico que se enfrentó con un particular por la posesión del predio, vendrá el proceso de diálogo para dar certeza jurídica a la universidad y poder ampliar su infraestructura.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Tula</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Conflicto predio escolar</Tema_segun_la_fuente>
+		<Sintesis>Tras concluir parte de un litigio por la posesión del predio en Tula de Allende, la rectoría de la UPE y la SEPH iniciarán negociaciones de compra para dar certeza jurídica al campus.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Miriam Avilés</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, UPE</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez, Daniel Fragoso Torres</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Anuncio de inversiones, el primer trimestre de 2027</Titular>
+		<Contenido>Con el décimo anuncio de inversión privada en Hidalgo existen 139 proyectos que representan un monto de 164 mil 414 millones de pesos, cifra que duplica lo gestionado por la anterior gestión estatal en sólo cuatro años; sin embargo, el gobernador Julio Menchaca Salazar reconoció que no es suficiente para atender todas las necesidades prioritarias, por lo que seguirán con el trabajo de atracción de compromisos. Aunque el mandatario prefirió no detallar qué tipo de empresas y en qué zonas podrían instalarse, adelantó un próximo anuncio de inversiones privadas para el primer trimestre de 2027, destacando también el récord de más de 51 mil empleos registrados ante el IMSS.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Anuncio de inversiones</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca adelantó un nuevo paquete de inversiones privadas para el primer trimestre de 2027 y reportó 139 proyectos acumulados por 164 mil 414 mdp.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Teodoro Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, IMSS</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Aseguran clima de seguridad para el proceso electoral</Titular>
+		<Contenido>A una semana de que inicie formalmente el proceso electoral 2026-2027 para renovar los 84 ayuntamientos y 30 diputaciones locales, el secretario de Gobierno de Hidalgo, Guillermo Olivares Reyna, garantizó las condiciones de seguridad y coordinación para que no existan riesgos en la organización y desarrollo de la elección del próximo año. El funcionario estatal resaltó el trabajo coordinado con las 12 fuerzas políticas y autoridades electorales, asegurando que al momento no existen focos rojos que pongan en riesgo los comicios del 6 de junio.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Blindaje electoral</Tema_segun_la_fuente>
+		<Sintesis>El secretario de Gobierno, Guillermo Olivares Reyna, garantizó condiciones de seguridad y coordinación con partidos y autoridades para el proceso electoral 2026-2027 sin focos rojos.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Teodoro Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh</Dependencias_mencionadas>
+		<Actores_mencionados>Guillermo Olivares Reyna</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Incrementan más del doble los apoyos culturales en Hidalgo</Titular>
+		<Contenido>Los recursos destinados a dos programas de apoyo a la creación artística y las culturas comunitarias en Hidalgo aumentaron más del doble en tres años, por una mayor coinversión estatal y federal, informó la secretaria de Cultura, Neyda Naranjo Baltazar, durante la Reunión Nacional de Cultura 2026 ante su homóloga federal, Claudia Curiel de Icaza. El PACMyC pasó de 2.4 mdp en 2023 a 7.25 mdp en 2026, y el PECDA subió de 2.8 mdp a 6.08 mdp. Además, Hidalgo coordinará la Mesa de Culturas Vivas.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Financiamiento de proyectos culturales</Tema_segun_la_fuente>
+		<Sintesis>La secretaria de Cultura, Neyda Naranjo, informó que los recursos de PACMyC y PECDA en Hidalgo crecieron más del doble en tres años y anunció cinco propuestas de cooperación nacional.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Neyda Naranjo Baltazar, Claudia Curiel de Icaza</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Música y teatro recorrerán municipios</Titular>
+		<Contenido>Hidalgo tendrá del 9 al 13 de diciembre actividades culturales en Pachuca, Ixmiquilpan, San Agustín Tlaxiaca, Santiago de Anaya y San Salvador. La cartelera incluye artes escénicas e identidad otomí y música huasteca en Ixmiquilpan, conciertos de la Banda Sinfónica y la Orquesta Sinfónica, El Cascanueces y pastorela en el Parque Cultural Hidalguense, así como cine comunitario en San Juan Solís y más de 40 muestras de cierre de ciclo del Centro de las Artes.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Cartelera cultural</Tema_segun_la_fuente>
+		<Sintesis>Del 9 al 13 de diciembre se presentarán actividades de música, teatro y cine comunitario en cinco municipios hidalguenses como parte del cierre de ciclo del Centro de las Artes.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>A través del IHE, Hidalgo celebra la etapa estatal del Concurso Nacional de Coros 2026: Cantos por la Paz</Titular>
+		<Contenido>Con la participación de niñas, niños y adolescentes de educación primaria, secundaria y especial, se realizó la etapa final estatal del Primer Concurso Nacional de Coros 2026: Cantos por la Paz en el Teatro San Francisco de Pachuca, con el propósito de promover la expresión artística, la convivencia armónica y la interpretación en Lengua de Señas Mexicana. En representación del titular del IHE, Natividad Castrejón Valdez, la coordinadora general de Educación Básica, Nancy Adriana León Vite, destacó el impulso a los coros escolares en congruencia con la visión educativa del gobernador Julio Menchaca Salazar. Resultaron ganadores planteles de Mixquiahuala, Pachuca de Soto y Actopan.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Educación artística</Tema_segun_la_fuente>
+		<Sintesis>El IHE realizó la etapa estatal del Concurso Nacional de Coros 2026 en Pachuca; escuelas de Mixquiahuala, Pachuca y Actopan avanzaron al Encuentro Regional.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, IHE, Cultura, Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez, Nancy Adriana León Vite, Julio Menchaca Salazar, José Nereo Lugo Moreno, Neyda Naranjo Baltazar, Wendy Anilú Juárez Melo, Martín Pérez Sierra</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Más de 30 mdp para mujeres</Titular>
+		<Contenido>Hidalgo ha destinado más de 30 millones de pesos en apoyos económicos para mujeres en situación de violencia durante la actual administración, informó Gabriela Hernández Pérez, directora del Instituto Hidalguense de las Mujeres (IHM). Recientemente se entregaron 2 mil 610 apoyos, de los cuales 260 fueron ayudas monetarias para mujeres de Atotonilco de Tula, Atitalaquia, Ajacuba, Tezontepec de Aldama, Tetepango, Tula de Allende y Tlaxcoapan, con una inversión superior a 3 mdp.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Atotonilco de Tula</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apoyo a La Mujer</Tema_segun_la_fuente>
+		<Sintesis>El Instituto Hidalguense de las Mujeres reportó una inversión acumulada superior a 30 mdp en apoyos económicos para mujeres en situación de violencia en el estado.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, IHM</Dependencias_mencionadas>
+		<Actores_mencionados>Gabriela Hernández Pérez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Comisión evita revictimizar en fichas de búsqueda</Titular>
+		<Contenido>El comisionado de Búsqueda de Personas de Hidalgo, Francisco García Reyes, señaló que cuando una persona desaparecida es encontrada muerta y tiene una ficha de búsqueda, la Comisión no coloca en ella la leyenda 'localizada sin vida', pues aseguró que eso es revictimizar.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Ficha De Búsqueda</Tema_segun_la_fuente>
+		<Sintesis>El titular de la CBPEH, Francisco García Reyes, explicó que la comisión omite la leyenda 'localizada sin vida' en las fichas de búsqueda para evitar revictimizar.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, CBPEH</Dependencias_mencionadas>
+		<Actores_mencionados>Francisco García Reyes</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Protección Civil alerta por las bajas temperaturas</Titular>
+		<Contenido>El descenso de temperaturas, las posibles heladas en la Sierra y las lluvias previstas para los próximos días mantienen en alerta preventiva a las autoridades de Protección Civil de Hidalgo, ante el ingreso de nuevas masas de aire frío que podrían llevar los termómetros a entre 0 y 5 grados.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Bajas temperaturas</Tema_segun_la_fuente>
+		<Sintesis>Protección Civil de Hidalgo mantiene alerta preventiva ante el descenso de temperaturas de entre 0 y 5 grados y posibles heladas en la Sierra.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>4</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, PC</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Trabajadores mantienen viva su fe</Titular>
+		<Contenido>Integrantes del departamento de Vialidades, de la Secretaría de Obras Públicas del estado, llevaron a cabo su tradicional peregrinación rumbo a la Basílica Menor de Guadalupe, mejor conocida como La Villita, en Pachuca.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>1</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Asuntos religiosos</Tema_segun_la_fuente>
+		<Sintesis>Trabajadores del departamento de Vialidades de la Sipdus realizaron su tradicional peregrinación hacia la Basílica Menor de Guadalupe (La Villita) en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Escenario, "positivo y promisorio" en Hidalgo, de cara a elecciones</Titular>
+		<Contenido>A una semana de que inicie el proceso electoral 2026-2027 el 15 de diciembre, el secretario de Gobierno, Guillermo Olivares Reyna, calificó el escenario político en Hidalgo como positivo y promisorio. Destacó que los partidos políticos y autoridades electorales coadyuvan con la Secretaría de Gobierno para garantizar una jornada de civilidad política y tranquilidad en la renovación del Congreso local y los 84 ayuntamientos.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Proceso electoral</Tema_segun_la_fuente>
+		<Sintesis>El secretario de Gobierno, Guillermo Olivares Reyna, aseguró que existen condiciones positivas y de civilidad política rumbo al inicio del proceso electoral 2026-2027 en Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lourdes Naranjo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, IEEH, Congreso, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Guillermo Olivares Reyna</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Reciben 33 propuestas directas tras foros con alumnos de universidad</Titular>
+		<Contenido>La SEPH presentó las conclusiones de los foros regionales Saber-nos Hidalgo, en los que participaron 5 mil 900 estudiantes en foros y más de 3 mil 180 jóvenes en mesas de deliberación, generando 210 acuerdos y 34 proyectos sobre agua, agricultura, accesibilidad y economía circular. El titular de la SEPH, Natividad Castrejón Valdez, y el gobernador Julio Menchaca destacaron la educación como la mejor inversión para impulsar la empleabilidad y el talento local.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Foros de consulta</Tema_segun_la_fuente>
+		<Sintesis>La SEPH y el gobernador Julio Menchaca encabezaron el cierre de los foros Saber-nos Hidalgo 2026, donde más de 9 mil estudiantes integraron propuestas para fortalecer la educación y el empleo.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lourdes Naranjo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez, Julio Menchaca</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Advierten sobre ofertas labores falsas</Titular>
+		<Contenido>La Secretaría de Bienestar e Inclusión Social (Sebiso) alertó sobre el incremento de fraudes relacionados con ofertas laborales en el extranjero y falsos servicios para tramitar visas y pasaportes durante el cierre de año. Exhortó a la población a acudir a la Dirección General de Atención al Migrante para recibir orientación gratuita sobre requisitos de visa estadunidense, citas y actas de nacimiento.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Prevención De Fraudes</Tema_segun_la_fuente>
+		<Sintesis>La Sebiso advirtió sobre fraudes en ofertas laborales en el extranjero y trámites migratorios, invitando a la población a recibir orientación gratuita en Atención al Migrante.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Bienestar</Dependencia>
+		<Dependencias_mencionadas>Bienestar</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Hidalgo apuesta por transformar la educación ante retos del empleo e inteligencia artificial</Titular>
+		<Contenido>Ante cientos de estudiantes de educación superior en el auditorio Gota de Plata, el gobernador Julio Menchaca Salazar encabezó el cierre de Encuentros Saber (NOS) Hidalgo 2026. El titular de la SEPH, Natividad Castrejón Valdez, detalló que el programa recorrió siete regiones con más de 5 mil 900 estudiantes en plenarias y más de 3 mil 180 jóvenes en mesas de deliberación, integrando 31 mesas temáticas, 40 Zonas Saberes, 34 proyectos y más de 210 acuerdos. Destacó la necesidad de sentar las bases de una visión educativa que responda al humanismo digital y la industria 4.0, vinculando la formación académica con los sectores productivos.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Foros de consulta</Tema_segun_la_fuente>
+		<Sintesis>La SEPH y el gobernador Julio Menchaca cerraron Encuentros Saber (NOS) Hidalgo 2026 en Pachuca, destacando más de 210 acuerdos y la necesidad de alinear la educación superior con la industria 4.0 y el humanismo digital.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Veida Martínez Miranda</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Natividad Castrejón Valdez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Intensificarán operativos contra pirotecnia irregular durante la segunda quincena de diciembre</Titular>
+		<Contenido>El subsecretario de Protección Civil y Gestión de Riesgos del estado, Román Bernal Díaz, anunció que durante la segunda quincena de diciembre se intensificarán los operativos contra la venta irregular de pirotecnia en coordinación con la Defensa y la Guardia Nacional. Precisó que aunque aún no hay clausuras de establecimientos, se ha asegurado material explosivo en pequeñas cantidades. Las inspecciones en mercados y carreteras se concentran en el Valle del Mezquital, principalmente en Santiago de Anaya, aunque abarcan todas las regiones. Recordó que los permisos de compra y venta se tramitan ante la Sedena y llamó a cuidar a menores y solicitar apoyo de Protección Civil en peregrinaciones.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Santiago de Anaya</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Pirotecnia</Tema_segun_la_fuente>
+		<Sintesis>Protección Civil estatal intensificará operativos contra la venta irregular de pirotecnia en la segunda quincena de diciembre junto con Defensa y Guardia Nacional, con mayor supervisión en Santiago de Anaya y el Valle del Mezquital.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Marco Cerón</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, PC, Sedena, GN</Dependencias_mencionadas>
+		<Actores_mencionados>Román Bernal Díaz</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Vinculan a proceso a presuntos feminicidas de Dania</Titular>
+		<Contenido>Un hombre y una mujer identificados con las iniciales G. H. H. y L. O. G. fueron vinculados a proceso por una autoridad judicial por el presunto delito de feminicidio cometido contra Dania Nayeli en Pachuca. Permanecerán en prisión preventiva con un plazo de cuatro meses para el cierre de la investigación complementaria. El caso es investigado por la Fiscalía de Delitos de Género y Trata de Personas de la PGJEH tras el hallazgo del cuerpo el 27 de noviembre de 2026 en la colonia Santa Julia, atendido inicialmente por la Secretaría de Seguridad Pública, Tránsito y Vialidad de Pachuca, y las órdenes de aprehensión fueron ejecutadas el 3 de diciembre por la Agencia de Investigación Criminal.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Proceso Por Feminicidio</Tema_segun_la_fuente>
+		<Sintesis>Una pareja (G. H. H. y L. O. G.) fue vinculada a proceso con prisión preventiva por el presunto feminicidio de Dania Nayeli en Pachuca; la PGJEH tendrá cuatro meses para la investigación complementaria.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Marco Cerón</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, Fiscalía de Género, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Dania Nayeli, G. H. H., L. O. G.</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Denuncian trabajadores del IMSS-Bienestar cobros indebidos en su nómina</Titular>
+		<Contenido>Trabajadores del sector salud transferidos al IMSS-Bienestar en Hidalgo denunciaron descuentos quincenales indebidos y sin autorización vía nómina por parte de la empresa Promobien (Famsa), afectando a alrededor de 110 personas con retenciones de entre 3 mil 900 y 4 mil pesos, incluso sobre créditos ya liquidados. La vocera Lidia Herrera Ángeles señaló que han presentado amparos y recordó las 7 carpetas de investigación abiertas desde 2022 en la PGJEH, explicando que el conflicto actual deriva del concurso mercantil y quiebra de Promobien. Llamaron al gobernador Julio Menchaca Salazar y a la secretaria de Salud, Vanessa Escalante Arroyo, a intervenir y acusaron de omisión a Sonia Ocampo Chapa, dirigente de la Sección 20 del SNTSA.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>IMSS-Bienestar</Tema_segun_la_fuente>
+		<Sintesis>Alrededor de 110 trabajadores transferidos al IMSS-Bienestar denunciaron descuentos quincenales no autorizados de Promobien (Famsa), promovieron amparos y pidieron la intervención del gobernador Julio Menchaca y de la SSH ante la omisión sindical.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Veida Martínez Miranda</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, IMSS, PGJEH, Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Lidia Herrera Ángeles, Julio Menchaca Salazar, Vanessa Escalante Arroyo, Sonia Ocampo Chapa</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Van más de 57.3 mdp en infraestructura para el Cereso de Pachuca</Titular>
+		<Contenido>La Secretaría de Infraestructura Pública y Desarrollo Urbano Sostenible (Sipdus) licitó cuatro obras para mejorar y ampliar el Centro de Reinserción Social (Cereso) de Pachuca con una inversión conjunta de 57 millones 342 mil 119 pesos, que incluyen una red eléctrica de mediana tensión, rehabilitación de la red de baja tensión, un módulo de tres aulas didácticas y dos galeras. Según el fallo del procedimiento EO-SIPDUS-N183-2026, la obra eléctrica costará 29 millones 983 mil 629.47 pesos y fue adjudicada a Rogier Mauricio Austria Márquez del 11 de diciembre de 2026 al 11 de junio de 2027, bajo revisión previa de la Secretaría de Seguridad Pública; el módulo de aulas contará con una inversión de 3 millones 506 mil 232.61 pesos.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Ampliación Cereso</Tema_segun_la_fuente>
+		<Sintesis>La Sipdus licitó cuatro obras de ampliación y mejora eléctrica y de aulas para el Cereso de Pachuca por más de 57.3 millones de pesos, con supervisión de ingreso a cargo de la Secretaría de Seguridad Pública.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Veida Martínez Miranda</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus, SSPH</Dependencias_mencionadas>
+		<Actores_mencionados>Rogier Mauricio Austria Márquez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Generan 34 proyectos en Saber-nos Hidalgo</Titular>
+		<Contenido>La Secretaría de Educación Pública de Hidalgo (SEPH) presentó las conclusiones de Saber-nos Hidalgo, donde en siete jornadas participaron 5 mil 900 estudiantes en plenarias y más de 3 mil 180 jóvenes en mesas de deliberación. Se integraron 31 mesas temáticas y 40 Zonas Saberes, presentando 34 proyectos sobre agua, agricultura, accesibilidad y economía circular.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>1</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Foros de consulta</Tema_segun_la_fuente>
+		<Sintesis>La SEPH presentó las conclusiones de los foros Saber-nos Hidalgo, en los que más de 9 mil estudiantes y docentes generaron 34 proyectos en temas de agua, agricultura, accesibilidad y economía circular.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Advierten sobre ofertas laborales falsas</Titular>
+		<Contenido>La Secretaría de Bienestar e Inclusión Social (Sebiso), a través de la Dirección General de Atención al Migrante, alertó sobre fraudes derivados de ofertas laborales en el extranjero y supuestos servicios para tramitar visas y pasaportes ante el incremento de ingresos de fin de año. Invitó a la población a acudir a sus oficinas para recibir orientación y filtrar ofertas falsas.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Prevención de fraudes laborales</Tema_segun_la_fuente>
+		<Sintesis>La Sebiso alertó a las familias hidalguenses sobre fraudes en ofertas laborales en el extranjero y trámites migratorios, ofreciendo orientación gratuita en la Dirección General de Atención al Migrante.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Bienestar</Dependencia>
+		<Dependencias_mencionadas>Bienestar</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Continuarán operativos para detener a conductores de uber</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar advirtió que continuarán en Hidalgo los operativos contra conductores que prestan servicio mediante la plataforma Uber, al señalar que operan fuera de la legalidad sin concesión estatal. La advertencia se da tras la detención de cinco personas y el aseguramiento de sus vehículos en Pachuca y Mineral de la Reforma; no descartó una futura regulación en el Congreso.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Operativo de transporte</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca confirmó que seguirán los operativos y sanciones contra conductores de Uber por carecer de concesión, tras cinco detenciones en Pachuca y Mineral de la Reforma.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Oscar Raúl Pérez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Congreso, PGJEH, Segobh</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Exigen apoyos económicos por vaguada monzónica</Titular>
+		<Contenido>Habitantes de Huehuetla bloquearon el acceso a la cabecera municipal desde el lunes 7 de diciembre para exigir ser incluidos en el padrón de apoyos de 400 mil pesos de Sedatu para afectados por la vaguada monzónica. Los inconformes reclamaron a funcionarios de la Dirección Regional de Gobernación, quienes los canalizaron a Sedatu para revisar sus casos; el bloqueo se retiró la madrugada del martes.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Huehuetla</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Bloqueo Carretero</Tema_segun_la_fuente>
+		<Sintesis>Pobladores de Huehuetla bloquearon el acceso a la cabecera municipal para exigir su inclusión en los apoyos de 400 mil pesos de Sedatu por la vaguada monzónica, dialogando con personal de Gobernación.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús Riveros</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Claudia Sheinbaum</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Vincularon a dos por feminicidio de Dania Nallely</Titular>
+		<Contenido>La Procuraduría General de Justicia del Estado de Hidalgo (PGJEH), mediante la Fiscalía de Delitos de Género y Trata de Personas, obtuvo la vinculación a proceso de G. H. H. y L. O. G. por el feminicidio de Dania Nallely, cuyo cuerpo fue hallado el 27 de noviembre en la colonia Santa Julia, en Pachuca. Ambos permanecerán en prisión preventiva durante cuatro meses de investigación complementaria.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>9</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Proceso Por Feminicidio</Tema_segun_la_fuente>
+		<Sintesis>Un juez vinculó a proceso con prisión preventiva a dos personas por el feminicidio de Dania Nallely en Pachuca, tras las investigaciones y órdenes de aprehensión ejecutadas por la PGJEH.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Dania Nallely</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Trabajadores de Salud denuncian sobrecobros</Titular>
+		<Contenido>Más de cien trabajadores del sector salud en Hidalgo transferidos al IMSS-Bienestar denunciaron descuentos quincenales de hasta 3 mil 900 pesos por presuntos créditos de la financiera Promobien que aseguran no haber contratado o ya haber liquidado, por lo que mantienen siete carpetas de investigación y señalan omisión sindical.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>IMSS-Bienestar</Tema_segun_la_fuente>
+		<Sintesis>Más de 110 empleados del sector salud transferidos al IMSS-Bienestar denunciaron la reactivación de descuentos quincenales de hasta 3 mil 900 pesos por presuntos créditos de Promobien.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erick Perales</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Lidia Herrera Ángeles, Marcos Hernández Aguilar, Sonia Ocampo Chapa</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Olivares augura ambiente de paz para elecciones del 27</Titular>
+		<Contenido>El secretario de Gobierno de Hidalgo, Guillermo Olivares Reyna, aseguró que existen condiciones favorables y de tranquilidad para el proceso electoral de 2027, en el que se renovarán 84 alcaldías y diputaciones locales y federales, gracias a la coordinación entre partidos políticos, autoridades electorales y gobierno estatal.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Proceso electoral</Tema_segun_la_fuente>
+		<Sintesis>El titular de la Segobh, Guillermo Olivares Reyna, destacó la coordinación con fuerzas políticas y autoridades electorales para garantizar comicios en paz en 2027.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Erick Perales</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, IEEH</Dependencias_mencionadas>
+		<Actores_mencionados>Guillermo Olivares Reyna</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Alertan por ofertas de empleo en el extranjero</Titular>
+		<Contenido>La Secretaría de Bienestar e Inclusión Social (Sebiso), a través de la Dirección General de Atención al Migrante, pidió precaución ante ofertas laborales fraudulentas en el extranjero y supuestos servicios de tramitación de visas y pasaportes durante la temporada de fin de año.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Prevención De Fraudes</Tema_segun_la_fuente>
+		<Sintesis>Sebiso alertó a la población sobre fraudes en ofertas de empleo en el extranjero y trámites migratorios, ofreciendo orientación gratuita en la Dirección de Atención al Migrante.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Bienestar</Dependencia>
+		<Dependencias_mencionadas>Bienestar</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Surgen 210 iniciativas de jóvenes en Saber (NOS)</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar encabezó el cierre estatal de los Encuentros Saber (NOS) Hidalgo 2026, donde participaron casi 6 mil estudiantes y se construyeron más de 210 iniciativas y 34 proyectos; además informó que en 2027 su gobierno destinará 35 mil millones de pesos a educación.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Foros de consulta</Tema_segun_la_fuente>
+		<Sintesis>Julio Menchaca clausuró el foro Saber (NOS) Hidalgo 2026, destacando más de 210 iniciativas juveniles y una inversión educativa proyectada de 35 mil millones de pesos para 2027.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, SEPH, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Jorge Alberto Reyes Hernández, Natividad Castrejón Valdez, Blanca Paloma Soto de la Concha, Samuel López Luciano, Víctor Manuel Sandoval Rivera</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Van a demoler primaria en Tulancingo; edificarán otra</Titular>
+		<Contenido>La SEPH anunció que la primaria Aquiles Serdán de Tulancingo será demolida y reconstruida por daños estructurales durante el ciclo escolar 2026-2027, por lo que las autoridades buscan una sede temporal o modalidad virtual ante el rechazo de padres de familia a dispersar al alumnado.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Reconstrucción de escuela</Tema_segun_la_fuente>
+		<Sintesis>Natividad Castrejón informó que la primaria Aquiles Serdán de Tulancingo será demolida y reconstruida durante un ciclo escolar debido a daños estructurales.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Octavio Jaimes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Robogirls UPT subcampeonas</Titular>
+		<Contenido>Las estudiantes de la Universidad Politécnica de Tulancingo (UPT), integrantes del equipo Robogirls, obtuvieron el segundo lugar en la competencia internacional BRICS Skills Competition 2026 en China, donde también fueron reconocidas otras instituciones hidalguenses.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Campeonato de robótica</Tema_segun_la_fuente>
+		<Sintesis>El equipo Robogirls de la Universidad Politécnica de Tulancingo ganó el segundo lugar en la competencia internacional de robótica BRICS Skills Competition 2026 en China.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Octavio Jaimes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Al Día Noticias</Medio_o_cuenta>
+		<Titular>Vinculan a proceso a 2 por feminicidio de Dania</Titular>
+		<Contenido>La PGJEH, a través de la Fiscalía de Delitos de Género y Trata de Personas, obtuvo la vinculación a proceso y prisión preventiva contra G. H. H. y L. O. G. por el feminicidio de Dania N., cuyo cuerpo fue hallado en la colonia Santa Julia en Pachuca.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Genero_periodistico>Boletín</Genero_periodistico>
+		<Tema_segun_la_fuente>Proceso Por Feminicidio</Tema_segun_la_fuente>
+		<Sintesis>Un juez vinculó a proceso y dictó prisión preventiva contra dos presuntos responsables del feminicidio de Dania N. en Pachuca, con cuatro meses para investigación complementaria.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>Sí</Es_replica>
+		<Medio_de_origen>Comunicado gubernamental</Medio_de_origen>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, Ayuntamiento</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Piden trabajadores del IMSS-Bienestar frenar descuentos</Titular>
+		<Contenido>Trabajadores del sector salud en Hidalgo transferidos al IMSS-Bienestar denunciaron ser víctimas de presuntos fraudes por parte de diversas financieras, por lo que promovieron amparos para evitar descuentos indebidos en sus salarios durante las últimas tres quincenas, afectando a poco más de 100 personas, y reprocharon la falta de respaldo del SNTSA dirigido por Sonia Ocampo Chapa.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>IMSS-Bienestar</Tema_segun_la_fuente>
+		<Sintesis>Más de 100 trabajadores transferidos al IMSS-Bienestar en Hidalgo promovieron amparos para frenar descuentos salariales indebidos por presuntos créditos fantasma y señalaron falta de respaldo sindical.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Carmen Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Presidencia, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Sonia Ocampo Chapa</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Buscan reorientar educación hacia la economía global</Titular>
+		<Contenido>La SEPH presentó las conclusiones de los foros Saber-nos Hidalgo, donde participaron 5 mil 900 estudiantes en plenarias y más de 3 mil 180 en mesas de deliberación, generando 34 proyectos y más de 210 acuerdos para orientar el modelo educativo hacia el humanismo digital, la industria 4.0, mecatrónica y ciberseguridad.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Foros de consulta</Tema_segun_la_fuente>
+		<Sintesis>La SEPH presentó los resultados de Saber-nos Hidalgo con más de 210 acuerdos y 34 proyectos estudiantiles para vincular la educación con la industria 4.0, el empleo y la tecnología.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Intensificarán operativos por compra-venta de pirotecnia</Titular>
+		<Contenido>El subsecretario de Protección Civil y Gestión de Riesgos, Román Bernal Díaz, informó que durante la segunda quincena de diciembre se intensificarán los operativos contra la venta irregular de pirotecnia en mercados y carreteras, especialmente en Santiago de Anaya y el Valle del Mezquital.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Pirotecnia</Tema_segun_la_fuente>
+		<Sintesis>Protección Civil estatal intensificará en la segunda quincena de diciembre los operativos contra la venta irregular de pirotecnia en mercados y carreteras de los 84 municipios.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Luis Godínez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Román Bernal Díaz</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Son vinculados los presuntos feminicidas de Dania Nallely</Titular>
+		<Contenido>Un juez de control vinculó a proceso por feminicidio a Griselda H. H. y Lucio O. G. por el asesinato de Dania Nallely, cuyo cuerpo fue hallado el 27 de noviembre en la colonia Ampliación Santa Julia de Pachuca; permanecerán en prisión preventiva oficiosa.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>6</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Proceso Por Feminicidio</Tema_segun_la_fuente>
+		<Sintesis>Autoridades judiciales vincularon a proceso y dictaron prisión preventiva oficiosa a dos presuntos coautores del feminicidio de Dania Nallely en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Luis Godínez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Dania Nallely, Griselda H. H., Lucio O. G.</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Denuncian 37 personas tortura en la entidad</Titular>
+		<Contenido>De enero a octubre de 2026, 37 personas denunciaron ante la PGJEH haber sido víctimas de tortura, acumulando 23 carpetas de investigación según el SESNSP, con mayor incidencia en Pachuca y Tulancingo.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Tortura</Tema_segun_la_fuente>
+		<Sintesis>Durante los primeros diez meses de 2026 se iniciaron 23 carpetas de investigación en Hidalgo por denuncias de tortura de 37 víctimas, principalmente en Pachuca y Tulancingo.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, Congreso, Presidencia</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Uber sigue en Pachuca pese a detenciones de choferes</Titular>
+		<Contenido>Pese a los operativos estatales que aseguraron cinco vehículos en Pachuca y Mineral de la Reforma, la aplicación Uber continúa operando en la capital; el gobernador Julio Menchaca reiteró que el servicio es ilegal sin concesión y que seguirán los operativos.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apps de transporte</Tema_segun_la_fuente>
+		<Sintesis>La plataforma Uber mantiene unidades activas en Pachuca mientras el gobernador Julio Menchaca advirtió que continuarán las detenciones y multas por operar sin concesión.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Congreso</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Aplicarán en CAIA modelo residencial a mujeres en 2027</Titular>
+		<Contenido>El regidor de Tulancingo Carlos Andrés de la Riva adelantó que a partir de abril de 2027 el Centro de Atención Integral de las Adicciones (CAIA), dependiente de la SSH, ampliará su infraestructura para brindar internamiento residencial a mujeres.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Prevención De Adicciones</Tema_segun_la_fuente>
+		<Sintesis>El CAIA en Tulancingo, operado por la SSH, habilitará a partir de abril de 2027 un modelo residencial con capacidad para atender e internar a 16 mujeres.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>María Antonieta Islas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Carlos Andrés de la Riva Larios</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Van coros hidalguenses a etapa regional</Titular>
+		<Contenido>Coros escolares de Mixquiahuala, Pachuca y Actopan ganaron la etapa estatal del Primer Concurso Nacional de Coros 2026 Cantos por la Paz, organizado por el IHE en el Teatro San Francisco de Pachuca.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Liga>9</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Concurso Nacional</Tema_segun_la_fuente>
+		<Sintesis>Agrupaciones corales escolares de Mixquiahuala, Pachuca y Actopan obtuvieron el primer lugar estatal en el Concurso Nacional de Coros Cantos por la Paz organizado por el IHE.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Cultura</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez, Nancy Adriana León Vite, José Nereo Lugo Moreno, Neyda Naranjo Baltazar</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Localizan un cadáver con lesiones de arma blanca en El Durazno</Titular>
+		<Contenido>El cuerpo sin vida de una persona con heridas de arma blanca fue hallado en la comunidad de El Durazno, municipio de Ixmiquilpan; la policía municipal atendió el reporte y la PGJEH inició la carpeta de investigación.</Contenido>
+		<Fecha_de_publicacion>2026-12-09</Fecha_de_publicacion>
+		<Municipio>Ixmiquilpan</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Homicidios</Tema_segun_la_fuente>
+		<Sintesis>Vecinos de El Durazno en Ixmiquilpan reportaron el hallazgo de un hombre sin vida con lesiones de arma blanca, por lo que la PGJEH abrió una investigación.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, Ayuntamiento</Dependencias_mencionadas>
+	</Nota>
+</NotasRadio>
