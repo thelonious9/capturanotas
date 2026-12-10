@@ -1,0 +1,828 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<NotasRadio xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>Amplían horario de Tuzobús por prueba</Titular>
+		<Contenido>El Sitmah informó que del 8 de diciembre de 2026 al 7 de enero de 2027, los servicios Parador y Exprés de la Ruta Troncal del Tuzobús ampliarán su horario hasta las 23:30 horas de lunes a sábado y 23:00 horas los domingos, como prueba piloto para evaluar el transporte nocturno en Hidalgo. La medida fue anunciada por Lyzbeth Robles Gutiérrez y Humberto Cabrera Román y no incluye por ahora rutas alimentadoras.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Ampliación Tuzobús</Tema_segun_la_fuente>
+		<Sintesis>La Ruta Troncal del Tuzobús operará con horario extendido del 8 de diciembre al 7 de enero como prueba piloto para evaluar la demanda de transporte nocturno en Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Blanca Soriano</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Sitmah</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles Gutiérrez, Humberto Cabrera Román</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Sol de Hidalgo</Medio_o_cuenta>
+		<Titular>El público nos ha recibido bien: director</Titular>
+		<Contenido>La Orquesta Sinfónica del Estado de Hidalgo (OSEH), dirigida artísticamente por Héctor Javier Reyes Bonilla, cerrará sus actividades de 2026 con la presentación gratuita de El Cascanueces el 19 de diciembre en el Auditorio Gota de Plata junto con Petipa Academia de Danza. Horacio Hernández, coordinador de la OSEH, destacó la buena respuesta del público en municipios y anunció la entrega de boletos en la Secretaría de Cultura.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Orquesta Sinfónica</Tema_segun_la_fuente>
+		<Sintesis>La OSEH y Petipa Academia de Danza presentarán El Cascanueces el 19 de diciembre en el Auditorio Gota de Plata con acceso gratuito mediante boletos en la Secretaría de Cultura.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Gustavo Vargas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura</Dependencias_mencionadas>
+		<Actores_mencionados>Horacio Hernández, Héctor Javier Reyes Bonilla, Cristina Alejandra López Gómez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Inicia prueba piloto del Tuzobús para extender horario</Titular>
+		<Contenido>El Sistema de Transporte Metropolitano de Hidalgo (Tuzobús) inició desde el 8 de diciembre una prueba piloto únicamente en la ruta troncal para extender el horario de servicio una hora más por las noches, informó la titular de la Semoth, Lyzbeth Robles Gutiérrez, además de emitir una convocatoria para contratar personal femenino.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>3</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Ampliación Tuzobús</Tema_segun_la_fuente>
+		<Sintesis>La Semoth puso en marcha una prueba piloto en la ruta troncal del Tuzobús para ampliar una hora el servicio nocturno tras solicitudes ciudadanas.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Adela Garmez</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Semot</Dependencia>
+		<Dependencias_mencionadas>Semot, Sitmah</Dependencias_mencionadas>
+		<Actores_mencionados>Lyzbeth Robles Gutiérrez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>La Jornada Hidalgo</Medio_o_cuenta>
+		<Titular>Denuncian a funcionario por despojo en El Cerezo</Titular>
+		<Contenido>El adulto mayor Sergio Loreto Hernández denunció el presunto despojo y venta irregular de lotes de dos fracciones de terreno en el ejido El Cerezo, en Pachuca, señalando que en contratos de compraventa aparece como testigo la firma del director general del Colegio de Hidalgo, por lo que pidió la intervención del gobernador para garantizar investigaciones imparciales.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>20</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Despojo</Tema_segun_la_fuente>
+		<Sintesis>Un adulto mayor denunció el presunto despojo de más de 21 mil metros cuadrados en El Cerezo y señaló la participación como testigo del titular del Colegio de Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Dulce Castillo</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, CEH, Gobernador</Dependencias_mencionadas>
+		<Actores_mencionados>Sergio Loreto Hernández, Susana Ivonne Calva García, Francisco Hernández Montiel, Juana Martínez Hernández, Itzel Lorenzo Hurtado</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Pisal. Inician su intervención en el Centro Cultural Hidalguense</Titular>
+		<Contenido>Los trabajos para reparar la obra de Bayron Gálvez, Homenaje a la Mujer del Mundo, que ya presentaba deterioro, iniciaron este miércoles con el cierre de las secciones que serán intervenidas.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>1</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Conservación del Patrimonio Cultural</Tema_segun_la_fuente>
+		<Sintesis>Inician los trabajos de reparación y cierre de secciones del pisal Homenaje a la Mujer del Mundo en el Centro Cultural Hidalguense.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura</Dependencias_mencionadas>
+		<Actores_mencionados>Bayron Gálvez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Siguen operativos de penalización a choferes de Uber</Titular>
+		<Contenido>Los operativos de revisión y detención de conductores que presten servicio de transporte público a través de aplicaciones móviles se mantienen y tendrán un refuerzo durante este cierre de 2026, aseguró el gobernador Julio Menchaca Salazar, al señalar que es una actividad fuera de la ley. Se han tomado medidas legales contra tres empresas y suman 129 multas, de las cuales 109 son por aplicaciones como Uber, Didi, InDrive y Blablacar, y 20 por oferta en redes sociales.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apps de transporte</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca advirtió que continuarán y se reforzarán los operativos y multas de hasta 87 mil pesos contra choferes de plataformas como Uber.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Teodoro Santos</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Semot, Congreso</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Llevan a Zimapán unidad de verificación vehicular</Titular>
+		<Contenido>Los habitantes de Zimapán contarán con un servicio cercano para realizar la verificación de sus vehículos tras la puesta en marcha de una Unidad Móvil de Verificación Vehicular del programa Muévete Verde. El alcalde Hermilo Trejo Rangel y la secretaria de Medio Ambiente y Recursos Naturales de Hidalgo, Mónica Patricia Mixtega Trejo, encabezaron la inauguración para reducir emisiones contaminantes y prevenir contingencias atmosféricas.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Zimapán</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Verificación vehicular</Tema_segun_la_fuente>
+		<Sintesis>Autoridades estatales y municipales pusieron en marcha una unidad móvil de verificación vehicular del programa Muévete Verde en Zimapán.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Semarnath</Dependencia>
+		<Dependencias_mencionadas>Semarnath, Ayuntamiento, Segobh</Dependencias_mencionadas>
+		<Actores_mencionados>Hermilo Trejo Rangel, Mónica Patricia Mixtega Trejo, Magdaleno Cervantes Bautista, Raciel Lira Vizueth</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Denuncian por despojo a director general del CEH</Titular>
+		<Contenido>Sergio Loreto Hernández Monzalvo, ejidatario de El Cerezo en Pachuca, pidió a la Procuraduría General de Justicia del estado imparcialidad y acceso a la justicia tras denunciar por presunto despojo de dos fracciones de parcela a seis personas, entre ellas el director general del Colegio del Estado de Hidalgo, Pablo Elías N. También inició juicio ante el Tribunal Unitario Agrario para exigir la restitución legal de los predios.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Despojo</Tema_segun_la_fuente>
+		<Sintesis>Un ejidatario de El Cerezo denunció por presunto despojo de dos fracciones de terreno al director general del Colegio del Estado de Hidalgo y a cinco personas más.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Alejandro Reyes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Sergio Loreto Hernández Monzalvo, Pablo Elías N</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Buscan evitar la venta de explosivos a los menores</Titular>
+		<Contenido>La Subsecretaría de Protección Civil y Gestión de Riesgos pidió a las unidades municipales reforzar acciones para prevenir la venta ilegal de fuegos pirotécnicos durante las fiestas decembrinas, informó Román Bernal Díaz. Señaló que cuando se detecte venta sin permiso se deberá dar aviso a la Secretaría de la Defensa Nacional y al Ministerio Público Federal, y llamó a padres de familia a evitar que niñas y niños manipulen pirotecnia.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Pirotecnia</Tema_segun_la_fuente>
+		<Sintesis>Protección Civil estatal pidió a los municipios vigilar mercados y viviendas para evitar la venta ilegal de pirotecnia y proteger a menores de edad.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Alejandro Reyes</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, Presidencia, Ayuntamiento, SSPH</Dependencias_mencionadas>
+		<Actores_mencionados>Román Bernal Díaz</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>SEP vincula a los jóvenes con servicios financieros</Titular>
+		<Contenido>Los estudiantes de educación superior y jóvenes emprendedores de Hidalgo tendrán nuevas opciones para desarrollar proyectos de negocio mediante un convenio entre la Secretaría de Educación Pública estatal, Nafin y Bancomext, que contempla asesoría técnica y vinculación financiera. El titular de la SEPH, Natividad Castrejón Valdez, destacó que la alianza impulsa las metas del Plan México.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Apoyo a emprendedores</Tema_segun_la_fuente>
+		<Sintesis>La SEPH firmó un convenio con Nafin y Bancomext para brindar asesoría técnica y servicios financieros a jóvenes emprendedores de educación superior.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Natividad Castrejón Valdez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>DANZA. El Cascanueces llega el 19 de diciembre al Auditorio Gota de Plata</Titular>
+		<Contenido>El Cascanueces llega el 19 de diciembre al Auditorio Gota de Plata, con la Orquesta Sinfónica del Estado de Hidalgo (OSEH) y Petipa Academia de Danza. La entrada será gratis; asistentes deberán contar con boleto de cortesía.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Orquesta Sinfónica</Tema_segun_la_fuente>
+		<Sintesis>La OSEH y Petipa Academia de Danza presentarán El Cascanueces de manera gratuita el 19 de diciembre en el Auditorio Gota de Plata.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Cultura</Dependencia>
+		<Dependencias_mencionadas>Cultura</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Alumnas de Conalep logran distinción</Titular>
+		<Contenido>Las estudiantes Angélica Sánchez Castelán y Paola Aguilar Flores, del Conalep Tulancingo, recibieron la Medalla de Campeón de Excelencia en la BRICS Skills Competition celebrada en Jining, China, en la categoría Embodied Intelligence Innovative Applications, junto con el instructor Luis Eugenio Cabrera Ortega.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Tulancingo</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Premio internacional</Tema_segun_la_fuente>
+		<Sintesis>Alumnas del Conalep Tulancingo obtuvieron la Medalla de Campeón de Excelencia en la BRICS Skills Competition en China.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Angélica Sánchez Castelán, Paola Aguilar Flores, Luis Eugenio Cabrera Ortega</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Alerta la Sebiso por fraudes con visas y empleos falsos</Titular>
+		<Contenido>La Sebiso alertó sobre fraudes por falsas ofertas de empleo en el extranjero y supuestos trámites de visas y pasaportes que aumentan al cierre de año y ponen en riesgo los ingresos de las familias hidalguenses.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Prevención De Fraudes</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Bienestar e Inclusión Social alertó sobre fraudes con falsas ofertas de empleo en el extranjero y trámites de visas.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Bienestar</Dependencia>
+		<Dependencias_mencionadas>Bienestar</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Refuerzan protección civil en planteles escolares</Titular>
+		<Contenido>Directivos escolares, madres y padres de familia participan en jornadas de capacitación en Protección Civil en Hidalgo para fortalecer la prevención y mejorar la respuesta de las comunidades educativas ante emergencias en los planteles del estado.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Prevención de accidentes</Tema_segun_la_fuente>
+		<Sintesis>Directivos y familias participan en jornadas de capacitación en Protección Civil en planteles escolares de Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh, SEPH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Milenio Hidalgo</Medio_o_cuenta>
+		<Titular>Reportan daños en muros de manantial</Titular>
+		<Contenido>La Comisión de Agua y Alcantarillado del Sistema Valle del Mezquital (CAASVAM) confirmó grietas en los muros del manantial Cerro Colorado, en Tezontepec de Aldama, aunque aseguró que aún no hay indicios de ingreso de agua residual tras una solicitud del Frente en Defensa del Manantial.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Tezontepec de Aldama</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Infraestructura Hidráulica</Tema_segun_la_fuente>
+		<Sintesis>CAASVAM confirmó grietas en los muros de mampostería del manantial Cerro Colorado en Tezontepec de Aldama sin ingreso de agua residual.</Sintesis>
+		<Jerarquia_de_la_nota>Breve</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>6</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+		<Actores_mencionados>Fernando Quijano Mota</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Ejidatario acusa de despojo a Pablo Vargas González</Titular>
+		<Contenido>Sergio Loreto Hernández Monsalvo, ejidatario del núcleo agrario El Cerezo en Pachuca, denunció el presunto despojo de dos fracciones de su parcela que suman 21 mil 80 metros cuadrados y señaló entre los involucrados al director general del Colegio del Estado de Hidalgo, Pablo Elías Vargas González.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Despojo</Tema_segun_la_fuente>
+		<Sintesis>Un ejidatario de El Cerezo solicitó la intervención de la PGJEH y del Tribunal Unitario Agrario tras denunciar el presunto despojo y venta irregular de lotes de su parcela, señalando a seis personas, incluido el director del Colegio del Estado de Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Ricardo Calleja</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH, PGJEH</Dependencias_mencionadas>
+		<Actores_mencionados>Sergio Loreto Hernández Monsalvo, Pablo Elías Vargas González</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Respalda Hidalgo siete acuerdos de la estrategia de seguridad</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar participó en Palacio Nacional en la 53 Sesión Ordinaria del Consejo Nacional de Seguridad Pública y la novena sesión del Consejo Nacional de Protección Civil, encabezadas por la presidenta Claudia Sheinbaum Pardo.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>CDMX</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Estrategia de seguridad</Tema_segun_la_fuente>
+		<Sintesis>Los 32 gobernadores aprobaron siete acuerdos para fortalecer la Estrategia Nacional de Seguridad, incluyendo inteligencia financiera, alertas de búsqueda, modelo contra la extorsión y criterios de fondos federales para 2027, con el respaldo de Julio Menchaca.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lorena Rosas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Presidencia, Gobernación</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Claudia Sheinbaum Pardo, Ernestina Godoy Ramos, Rosa Icela Rodríguez Velázquez, Laura Velázquez Alzua</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresiones locales</Canal>
+		<Medio_o_cuenta>El Universal Hidalgo</Medio_o_cuenta>
+		<Titular>Piden 84.9 mdp para rehabilitar estaciones</Titular>
+		<Contenido>La empresa Grupo Goler S.A. de C.V. presentó la única oferta dentro de la licitación EO-SIPDUS-N204-2026 para rehabilitar las 36 estaciones del Tuzobús en Pachuca por 84 millones 968 mil 892 pesos sin IVA, en un plazo de 366 días naturales.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Licitaciones</Tema_segun_la_fuente>
+		<Sintesis>Sipdus emitirá el 11 de diciembre el fallo de la licitación para rehabilitar los 36 paraderos del Tuzobús, donde Grupo Goler fue el único postor; las obras contemplan pintar las estaciones de guinda e instalar sistema de audio.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lorena Rosas</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus, Oficialía Mayor</Dependencias_mencionadas>
+		<Actores_mencionados>Edgar Orlando Ángeles Pérez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Menchaca respalda acuerdos nacionales de seguridad impulsados por Sheinbaum</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar asistió a los consejos nacionales de Seguridad Pública y Protección Civil encabezados por la presidenta Claudia Sheinbaum Pardo en Palacio Nacional. La mandataria reconoció la coordinación entre la federación y las entidades para disminuir delitos, destacando una baja de 51% en homicidio doloso. Menchaca respaldó los acuerdos alcanzados, entre ellos un plan estatal para fortalecer las instituciones de seguridad pública y procuración de justicia 2027-2030, la creación de la Coordinación Nacional de Inteligencia Financiera, un modelo contra la extorsión, la alerta estatal de búsqueda inmediata, la actualización del Registro Nacional de Incidencia Delictiva y el modelo nacional de centros de comando y control.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>CDMX</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Estrategia de seguridad</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca Salazar participó en Palacio Nacional en las sesiones del Consejo Nacional de Seguridad Pública y Protección Civil y respaldó los acuerdos nacionales impulsados por la presidenta Claudia Sheinbaum.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Presidencia</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Claudia Sheinbaum Pardo, Ernestina Godoy Ramos</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Síntesis</Medio_o_cuenta>
+		<Titular>Gusano barrenador en humanos se extiende a 24 municipios</Titular>
+		<Contenido>Hidalgo acumula 34 casos de miasis por Cochliomyia hominivorax, conocida como gusano barrenador en humanos, distribuidos en 24 municipios de la entidad de acuerdo con el listado de la semana epidemiológica 46. Metztitlán y Tenango de Doria encabezan los registros con tres casos cada uno, seguidos de Huichapan, Ixmiquilpan, Tianguistengo, Atotonilco el Grande, Tlanchinol y Santiago de Anaya con dos casos, y otros 16 municipios con un caso. Los contagios afectan principalmente a adultos mayores de entre 70 y más de 90 años, ubicando a Hidalgo entre los diez estados con mayor incidencia nacional.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>2</Liga>
+		<Municipio>N/A</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Gusano barrenador</Tema_segun_la_fuente>
+		<Sintesis>Hidalgo acumuló 34 casos de gusano barrenador en humanos distribuidos en 24 municipios, principalmente en adultos mayores, ubicándose entre las diez entidades con mayor incidencia del país.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Veida Martínez Miranda</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Continúa SEPH capacitación en Protección Civil</Titular>
+		<Contenido>La Secretaría de Educación Pública de Hidalgo (SEPH) continúa con las acciones de capacitación en materia de Protección Civil para planteles educativos, como parte del seguimiento a la jornada de Actualización y Capacitación de Comités de Protección Civil y Seguridad Escolar. La capacitación está dirigida a directivos escolares y madres y padres de familia integrantes de los Consejos de Participación Escolar, con dos representantes por plantel.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Capacitación PC</Tema_segun_la_fuente>
+		<Sintesis>La SEPH da seguimiento a la capacitación en Protección Civil para directivos y padres de familia de planteles escolares en Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>8</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Julio Menchaca respalda acuerdos nacionales para la seguridad</Titular>
+		<Contenido>El gobernador Julio Menchaca Salazar participó en los consejos nacionales de Seguridad Pública y Protección Civil, encabezados por la presidenta de México, Claudia Sheinbaum Pardo, junto a autoridades de los 32 estados. Durante las jornadas, Sheinbaum destacó que el homicidio doloso se redujo en un 51 por ciento y refrendó su compromiso para continuar con esta tendencia. Menchaca respaldó las acciones del Gobierno de México y avaló acuerdos como la creación de un plan estatal 2027-2030, la Coordinación Nacional de Inteligencia Financiera, un modelo contra la extorsión, una alerta estatal de búsqueda inmediata y la actualización del Registro Nacional de Incidencia Delictiva.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Municipio>CDMX</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Estrategia de seguridad</Tema_segun_la_fuente>
+		<Sintesis>El gobernador Julio Menchaca Salazar participó en los consejos nacionales de Seguridad Pública y Protección Civil y respaldó los acuerdos encabezados por Claudia Sheinbaum.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>Gobernador</Dependencia>
+		<Dependencias_mencionadas>Gobernador, Presidencia, Seguridad Ciudadana, GN</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Claudia Sheinbaum Pardo, Marcela Figueroa Franco</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Singuilucan obtiene el distintivo “Pueblo con Sabor”</Titular>
+		<Contenido>El municipio de Singuilucan recibió oficialmente el distintivo Pueblo con Sabor, otorgado por la Secretaría de Turismo del Estado de Hidalgo, en reconocimiento a su riqueza gastronómica, cultural y al legado de generaciones que han preservado la tradición magueyera y pulquera. Durante la entrega estuvo presente la presidenta municipal, Yazmín Dávila López, junto con más de 20 productores de maguey y pulque y cocineras tradicionales.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Municipio>Singuilucan</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Turismo Gastronómico</Tema_segun_la_fuente>
+		<Sintesis>La Secretaría de Turismo estatal otorgó el distintivo Pueblo con Sabor a Singuilucan por su gastronomía y tradición magueyera y pulquera.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>16</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Abel Ricardo Flores</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Turismo</Dependencia>
+		<Dependencias_mencionadas>Turismo, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Yazmín Dávila López</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Plaza Juárez</Medio_o_cuenta>
+		<Titular>Desmantelan predio; almacenaban combustible de dudoso origen</Titular>
+		<Contenido>Durante un sorpresivo cateo desplegado en la colonia Guadalupe Victoria, en el municipio de Cuautepec de Hinojosa, elementos de la Secretaría de Seguridad Pública de Hidalgo (SSPH) aseguraron 7 mil 332 litros de combustible ilícito distribuidos en 223 contenedores, además de mangueras, una bomba eléctrica y una camioneta. En el operativo participaron la Defensa, Guardia Nacional y PGJEH.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Municipio>Cuautepec</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>ROBO DE HIDROCARBURO</Tema_segun_la_fuente>
+		<Sintesis>La SSPH, en coordinación con fuerzas federales y la PGJEH, aseguró más de 7 mil 300 litros de combustible ilícito en Cuautepec de Hinojosa.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Portada</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Redacción</Autor>
+		<Tipo_de_autor>Redacción</Tipo_de_autor>
+		<Dependencia>SSPH</Dependencia>
+		<Dependencias_mencionadas>SSPH, Sedena, GN, PGJEH</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Destina Sipdus 57.3 mdp para 3 obras en penal de la capital</Titular>
+		<Contenido>A través de diversas licitaciones (N186-2026, N173-2026 y N172-2026), la Secretaría de Infraestructura Pública y Desarrollo Urbano Sostenible (Sipdus) destinó 57 millones 342 mil 118 pesos para tres obras en el Centro de Reinserción Social (Cereso) de Pachuca: un módulo con tres aulas didácticas, la construcción de una red eléctrica de baja tensión y el mejoramiento y ampliación de dos galeras.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Ampliación Cereso</Tema_segun_la_fuente>
+		<Sintesis>Sipdus destinó más de 57.3 millones de pesos mediante licitaciones para construir aulas, red eléctrica y ampliar galeras en el Cereso de Pachuca.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Grupo Goler pide hacerse cargo de rehabilitación de 32 estaciones del Tuzobús</Titular>
+		<Contenido>Por un monto de 84 millones 968 mil 892.85 pesos, Grupo Goler presentó su propuesta en la licitación EO-SIPDUS-N204-2026 de la Sipdus para el mantenimiento y rehabilitación integral de las 32 estaciones del Sistema de Transporte Metropolitano (Tuzobús) en Pachuca, trabajos que durarían 365 días. El gobernador Julio Menchaca señaló previamente un techo presupuestal de 100 millones de pesos, mientras que el oficial mayor Edgar Orlando Ángeles Pérez confirmó que serán color guinda.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>4</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Neutro</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Licitaciones</Tema_segun_la_fuente>
+		<Sintesis>Grupo Goler ofertó casi 85 millones de pesos en la licitación de Sipdus para rehabilitar 32 estaciones del Tuzobús durante un año.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Sipdus</Dependencia>
+		<Dependencias_mencionadas>Sipdus, Semot, Gobernador, Oficialía Mayor</Dependencias_mencionadas>
+		<Actores_mencionados>Julio Menchaca Salazar, Edgar Orlando Ángeles Pérez</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Costos de titulación frenan a egresados</Titular>
+		<Contenido>La falta de solvencia económica, la necesidad de trabajar mientras estudian y los costos de titulación figuran entre los principales factores que provocan deserción escolar en instituciones particulares de educación superior en Hidalgo, señaló el subsecretario de Educación Media Superior y Superior, Daniel Fragoso Torres, durante una reunión en la UCLAH, donde anunció acceso a una plataforma de matrícula y convenios con el IHFES.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Deserción escolar</Tema_segun_la_fuente>
+		<Sintesis>El subsecretario Daniel Fragoso señaló que la falta de recursos y los costos de titulación frenan la eficiencia terminal en universidades privadas.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lizania Zavala</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Daniel Fragoso Torres</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Autoridades impulsan evaluación y colaboración entre universidades</Titular>
+		<Contenido>Autoridades educativas y directivos de instituciones de educación superior públicas y privadas se reunieron en la UCLAH para revisar mecanismos de evaluación y fortalecer la colaboración académica y financiera. Participaron el subsecretario Daniel Fragoso Torres, la rectora Begoña Márquez Camacho y representantes del Colegio del Estado de Hidalgo y del Instituto Hidalguense de Educación para Adultos.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>5</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Coordinación Interinstitucional</Tema_segun_la_fuente>
+		<Sintesis>Autoridades de la SEPH, CEH, IHEA y rectores acordaron cuatro reuniones en 2027 para fortalecer evaluación, acreditación y retención estudiantil.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Lizania Zavala</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SEPH</Dependencia>
+		<Dependencias_mencionadas>SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Begoña Márquez Camacho, Daniel Fragoso Torres</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Piden avance en pesquisa de un caso de despojo</Titular>
+		<Contenido>El ejidatario Sergio Lorenzo Hernández Monzalvo pidió a la Procuraduría General de Justicia del Estado de Hidalgo (PGJEH) que avancen las investigaciones por el presunto despojo de dos fracciones de una parcela en San Miguel Cerezo, en Pachuca, que involucra a seis personas, entre ellas el director del Colegio del Estado de Hidalgo, Pablo Elías V. G., además de denuncias por fraude.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Despojo</Tema_segun_la_fuente>
+		<Sintesis>Ejidatario de San Miguel Cerezo solicitó a la PGJEH avanzar e investigar con imparcialidad un presunto despojo que involucra al titular del Colegio de Hidalgo.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Jesús León</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>PGJEH</Dependencia>
+		<Dependencias_mencionadas>PGJEH, SEPH</Dependencias_mencionadas>
+		<Actores_mencionados>Sergio Lorenzo Hernández Monzalvo, Pablo Elías V. G.</Actores_mencionados>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Piden acelerar investigaciones por el hostigamiento en RTVH</Titular>
+		<Contenido>Después de la denuncia pública contra el director general de Radio y Televisión de Hidalgo (RTVH) y otros dos funcionarios por acoso y hostigamiento laboral, la Colectiva Feminista Mercadita las Insurgentas pidió dar celeridad a las investigaciones y la destitución del presunto agresor principal, revelando la existencia de al menos otras dos víctimas anónimas y tres señalamientos en otras dependencias.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>8</Liga>
+		<Municipio>Pachuca</Municipio>
+		<Sentimiento_de_la_fuente>Negativo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Hostigamiento Laboral</Tema_segun_la_fuente>
+		<Sintesis>Mercadita las Insurgentas exigió celeridad en las investigaciones por acoso y hostigamiento laboral en RTVH y reportó nuevas denuncias anónimas.</Sintesis>
+		<Jerarquia_de_la_nota>Cabeza</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>20</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>Sí</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Carmen Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>Segobh</Dependencia>
+		<Dependencias_mencionadas>Segobh</Dependencias_mencionadas>
+	</Nota>
+	<Nota>
+		<Canal>Impresos locales</Canal>
+		<Medio_o_cuenta>Criterio</Medio_o_cuenta>
+		<Titular>Refuerzan las medidas para venta de comida</Titular>
+		<Contenido>Con motivo de las festividades guadalupanas en Huejutla, personal de Copriseh y Protección Civil municipal capacitaron a responsables de alrededor de 30 puestos ambulantes de alimentos sobre higiene, conservación e instalación segura de tanques de gas para prevenir enfermedades gastrointestinales.</Contenido>
+		<Fecha_de_publicacion>2026-12-10</Fecha_de_publicacion>
+		<Liga>7</Liga>
+		<Municipio>Huejutla</Municipio>
+		<Sentimiento_de_la_fuente>Positivo</Sentimiento_de_la_fuente>
+		<Jerarquia_del_medio>1</Jerarquia_del_medio>
+		<Alcance_del_medio>13262</Alcance_del_medio>
+		<Unidad_del_alcance>Tiraje</Unidad_del_alcance>
+		<Genero_periodistico>Nota</Genero_periodistico>
+		<Tema_segun_la_fuente>Capacitación sanitaria</Tema_segun_la_fuente>
+		<Sintesis>Copriseh y Protección Civil municipal capacitaron a 30 vendedores ambulantes de comida en Huejutla previo a las festividades guadalupanas.</Sintesis>
+		<Jerarquia_de_la_nota>Secundaria</Jerarquia_de_la_nota>
+		<Posicion>Interior</Posicion>
+		<Dimension>12</Dimension>
+		<Unidad_de_la_dimension>Módulos</Unidad_de_la_dimension>
+		<Con_fotografia>No</Con_fotografia>
+		<Es_replica>No</Es_replica>
+		<Autor>Salomón Hernández</Autor>
+		<Tipo_de_autor>Reportero</Tipo_de_autor>
+		<Dependencia>SSH</Dependencia>
+		<Dependencias_mencionadas>SSH, Ayuntamiento</Dependencias_mencionadas>
+		<Actores_mencionados>Wilibaldo Vite Ballato</Actores_mencionados>
+	</Nota>
+</NotasRadio>
